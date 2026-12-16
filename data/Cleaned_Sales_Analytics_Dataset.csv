@@ -1,0 +1,1001 @@
+Order_ID,Order_Date,Product,Category,City,Quantity,Unit_Price,Sales,Cost,Profit,Customer_Segment,Payment_Method
+ORD-1001,2025-05-24,Sneakers,Clothing,Bhopal,4,2613,10452,5984,4468,Small Business,Cash
+ORD-1002,2025-05-11,Jacket,Clothing,Kolkata,2,2797,5594,3232,2362,Corporate,Cash
+ORD-1003,2026-09-05,Cookware Set,Home & Kitchen,Chennai,2,2657,5314,3162,2152,Corporate,Cash
+ORD-1004,2026-06-27,Water Bottle,Home & Kitchen,Indore,8,493,3944,1920,2024,Consumer,UPI
+ORD-1005,2025-10-21,USB Drive,Electronics,Pune,6,585,3510,1932,1578,Consumer,Credit Card
+ORD-1006,2026-02-08,Headphones,Electronics,Hyderabad,2,1808,3616,2066,1550,Consumer,Cash
+ORD-1007,2026-08-24,T-Shirt,Clothing,Pune,3,650,1950,945,1005,Consumer,Debit Card
+ORD-1008,2026-07-12,Bluetooth Speaker,Electronics,Hyderabad,2,2164,4328,3138,1190,Corporate,Cash
+ORD-1009,2025-11-10,Cookware Set,Home & Kitchen,Hyderabad,5,2420,12100,7975,4125,Consumer,Debit Card
+ORD-1010,2026-07-22,Jacket,Clothing,Pune,6,2861,17166,9996,7170,Consumer,Credit Card
+ORD-1011,2026-08-10,Keyboard,Electronics,Bhopal,4,1305,5220,2756,2464,Consumer,UPI
+ORD-1012,2025-10-20,T-Shirt,Clothing,Delhi,5,643,3215,1540,1675,Small Business,UPI
+ORD-1013,2026-05-27,Wireless Mouse,Electronics,Indore,1,688,688,388,300,Consumer,UPI
+ORD-1014,2026-05-04,Jacket,Clothing,Hyderabad,4,2755,11020,6392,4628,Consumer,UPI
+ORD-1015,2025-11-23,Keyboard,Electronics,Mumbai,8,1320,10560,5944,4616,Small Business,Cash
+ORD-1016,2025-11-16,Sneakers,Clothing,Kolkata,4,2304,9216,5424,3792,Consumer,UPI
+ORD-1017,2025-01-14,Electric Kettle,Home & Kitchen,Jaipur,5,1408,7040,4755,2285,Corporate,Credit Card
+ORD-1018,2026-06-25,T-Shirt,Clothing,Delhi,5,626,3130,1400,1730,Consumer,Credit Card
+ORD-1019,2026-07-21,Storage Box,Home & Kitchen,Indore,2,646,1292,770,522,Small Business,Debit Card
+ORD-1020,2025-10-26,Storage Box,Home & Kitchen,Delhi,5,634,3170,2040,1130,Corporate,UPI
+ORD-1021,2026-01-23,Storage Box,Home & Kitchen,Delhi,4,774,3096,1536,1560,Consumer,UPI
+ORD-1022,2025-01-08,Electric Kettle,Home & Kitchen,Chennai,4,1357,5428,3788,1640,Consumer,Debit Card
+ORD-1023,2026-06-06,USB Drive,Electronics,Jaipur,6,529,3174,1848,1326,Corporate,UPI
+ORD-1024,2026-01-26,Desk Lamp,Stationery,Pune,2,999,1998,1312,686,Small Business,Cash
+ORD-1025,2026-10-09,Mixer Grinder,Home & Kitchen,Mumbai,8,3085,24680,18040,6640,Small Business,UPI
+ORD-1026,2025-03-06,Keyboard,Electronics,Jaipur,4,1342,5368,3060,2308,Small Business,Cash
+ORD-1027,2025-10-20,Cookware Set,Home & Kitchen,Pune,3,2782,8346,5232,3114,Consumer,Debit Card
+ORD-1028,2025-02-18,Wireless Mouse,Electronics,Chennai,8,619,4952,2928,2024,Consumer,UPI
+ORD-1029,2026-12-14,Sneakers,Clothing,Jaipur,7,2264,15848,9842,6006,Small Business,Credit Card
+ORD-1030,2025-01-13,Bluetooth Speaker,Electronics,Hyderabad,1,2281,2281,1412,869,Consumer,Credit Card
+ORD-1031,2025-01-18,Sneakers,Clothing,Jaipur,5,2265,11325,7605,3720,Corporate,UPI
+ORD-1032,2025-04-05,Headphones,Electronics,Delhi,8,1777,14216,8368,5848,Corporate,Net Banking
+ORD-1033,2025-04-16,Bluetooth Speaker,Electronics,Hyderabad,8,2173,17384,12104,5280,Consumer,UPI
+ORD-1034,2026-06-12,Water Bottle,Home & Kitchen,Chennai,8,464,3712,1968,1744,Consumer,Cash
+ORD-1035,2025-11-27,USB Drive,Electronics,Mumbai,1,595,595,314,281,Consumer,Debit Card
+ORD-1036,2026-10-24,Office Chair,Stationery,Delhi,5,5152,25760,18130,7630,Corporate,Cash
+ORD-1037,2026-08-24,Cookware Set,Home & Kitchen,Chennai,2,2475,4950,3534,1416,Consumer,UPI
+ORD-1038,2026-10-22,Jeans,Clothing,Indore,2,1730,3460,1648,1812,Small Business,UPI
+ORD-1039,2026-05-22,Headphones,Electronics,Bhopal,2,1666,3332,1994,1338,Consumer,UPI
+ORD-1040,2026-12-04,Jacket,Clothing,Bengaluru,6,2762,16572,9612,6960,Small Business,Cash
+ORD-1041,2026-04-04,Headphones,Electronics,Bengaluru,2,1714,3428,2074,1354,Consumer,UPI
+ORD-1042,2025-03-18,Electric Kettle,Home & Kitchen,Bhopal,5,1384,6920,4740,2180,Small Business,UPI
+ORD-1043,2026-02-18,Desk Lamp,Stationery,Jaipur,8,1227,9816,5448,4368,Corporate,Cash
+ORD-1044,2026-08-19,Bluetooth Speaker,Electronics,Delhi,5,2432,12160,7930,4230,Consumer,Debit Card
+ORD-1045,2026-03-08,Wireless Mouse,Electronics,Mumbai,2,653,1306,770,536,Consumer,Credit Card
+ORD-1046,2026-07-21,Cookware Set,Home & Kitchen,Kolkata,4,2732,10928,6580,4348,Small Business,Credit Card
+ORD-1047,2025-05-25,Cookware Set,Home & Kitchen,Chennai,5,2825,14125,8710,5415,Consumer,Debit Card
+ORD-1048,2025-12-26,Wireless Mouse,Electronics,Chennai,6,614,3684,2412,1272,Consumer,Debit Card
+ORD-1049,2026-06-01,USB Drive,Electronics,Indore,6,505,3030,1926,1104,Small Business,Cash
+ORD-1050,2025-03-06,Jacket,Clothing,Mumbai,7,3010,21070,12376,8694,Corporate,UPI
+ORD-1051,2025-12-06,T-Shirt,Clothing,Delhi,2,615,1230,606,624,Consumer,Cash
+ORD-1052,2026-08-27,Jacket,Clothing,Indore,4,2889,11556,7056,4500,Consumer,UPI
+ORD-1053,2026-06-06,Sneakers,Clothing,Pune,4,2569,10276,5960,4316,Small Business,Cash
+ORD-1054,2026-11-18,USB Drive,Electronics,Indore,3,533,1599,852,747,Small Business,Credit Card
+ORD-1055,2025-09-15,Water Bottle,Home & Kitchen,Jaipur,6,460,2760,1476,1284,Consumer,Credit Card
+ORD-1056,2025-07-13,Notebook Pack,Stationery,Chennai,6,277,1662,618,1044,Corporate,UPI
+ORD-1057,2026-05-31,T-Shirt,Clothing,Chennai,6,542,3252,1788,1464,Consumer,Credit Card
+ORD-1058,2026-01-25,Water Bottle,Home & Kitchen,Indore,3,496,1488,720,768,Small Business,Cash
+ORD-1059,2025-01-18,USB Drive,Electronics,Hyderabad,7,508,3556,2268,1288,Corporate,UPI
+ORD-1060,2026-09-03,Desk Lamp,Stationery,Jaipur,1,1048,1048,613,435,Consumer,Net Banking
+ORD-1061,2026-08-09,Backpack,Clothing,Hyderabad,1,1172,1172,668,504,Small Business,UPI
+ORD-1062,2025-03-27,Pen Set,Stationery,Jaipur,1,194,194,75,119,Corporate,Cash
+ORD-1063,2026-01-21,Headphones,Electronics,Jaipur,2,1669,3338,2162,1176,Corporate,Cash
+ORD-1064,2025-03-13,Bluetooth Speaker,Electronics,Jaipur,6,2262,13572,8670,4902,Small Business,Debit Card
+ORD-1065,2025-11-24,Wireless Mouse,Electronics,Jaipur,5,591,2955,2070,885,Consumer,UPI
+ORD-1066,2025-07-01,Keyboard,Electronics,Hyderabad,8,1201,9608,6024,3584,Corporate,UPI
+ORD-1067,2025-07-03,Desk Organizer,Stationery,Hyderabad,3,514,1542,804,738,Small Business,UPI
+ORD-1068,2026-11-27,Storage Box,Home & Kitchen,Indore,4,703,2812,1428,1384,Consumer,UPI
+ORD-1069,2025-04-20,Storage Box,Home & Kitchen,Delhi,5,728,3640,1875,1765,Consumer,Debit Card
+ORD-1070,2025-04-16,Electric Kettle,Home & Kitchen,Mumbai,1,1488,1488,896,592,Corporate,Debit Card
+ORD-1071,2025-06-25,Jacket,Clothing,Jaipur,6,2922,17532,9606,7926,Consumer,Credit Card
+ORD-1072,2026-02-03,Jacket,Clothing,Chennai,3,2836,8508,5136,3372,Small Business,Credit Card
+ORD-1073,2025-10-02,Mixer Grinder,Home & Kitchen,Delhi,7,3101,21707,16597,5110,Consumer,UPI
+ORD-1074,2025-12-15,Desk Lamp,Stationery,Indore,1,1058,1058,633,425,Consumer,Debit Card
+ORD-1075,2026-05-22,Headphones,Electronics,Indore,7,1959,13713,7406,6307,Corporate,UPI
+ORD-1076,2025-10-31,Cookware Set,Home & Kitchen,Pune,8,2909,23272,14192,9080,Corporate,Debit Card
+ORD-1077,2026-06-25,Electric Kettle,Home & Kitchen,Bengaluru,6,1354,8124,5148,2976,Consumer,UPI
+ORD-1078,2026-07-27,Desk Lamp,Stationery,Kolkata,8,1125,9000,5480,3520,Consumer,Credit Card
+ORD-1079,2025-12-09,Mixer Grinder,Home & Kitchen,Delhi,1,3412,3412,2226,1186,Consumer,UPI
+ORD-1080,2025-05-19,Desk Lamp,Stationery,Delhi,1,1046,1046,628,418,Corporate,Credit Card
+ORD-1081,2026-02-02,Keyboard,Electronics,Hyderabad,2,1303,2606,1472,1134,Corporate,Cash
+ORD-1082,2026-10-28,USB Drive,Electronics,Chennai,3,560,1680,876,804,Consumer,Cash
+ORD-1083,2025-03-27,Pen Set,Stationery,Chennai,5,198,990,355,635,Consumer,Credit Card
+ORD-1084,2026-03-26,Cookware Set,Home & Kitchen,Hyderabad,1,2568,2568,1814,754,Consumer,UPI
+ORD-1085,2025-10-28,Keyboard,Electronics,Pune,1,1325,1325,714,611,Corporate,UPI
+ORD-1086,2026-07-28,Wireless Mouse,Electronics,Hyderabad,6,676,4056,2520,1536,Consumer,Cash
+ORD-1087,2025-11-25,Desk Organizer,Stationery,Chennai,6,556,3336,1632,1704,Consumer,Debit Card
+ORD-1088,2025-03-18,Storage Box,Home & Kitchen,Kolkata,5,731,3655,2045,1610,Consumer,Debit Card
+ORD-1089,2025-12-29,Sneakers,Clothing,Jaipur,3,2225,6675,4029,2646,Consumer,Net Banking
+ORD-1090,2026-04-09,Mixer Grinder,Home & Kitchen,Bhopal,8,3170,25360,18848,6512,Corporate,Cash
+ORD-1091,2026-11-12,Desk Organizer,Stationery,Bhopal,7,454,3178,1785,1393,Consumer,Debit Card
+ORD-1092,2025-10-08,Sneakers,Clothing,Chennai,7,2617,18319,10542,7777,Consumer,UPI
+ORD-1093,2025-07-07,Jeans,Clothing,Hyderabad,7,1442,10094,5964,4130,Consumer,Credit Card
+ORD-1094,2026-01-10,Office Chair,Stationery,Pune,6,4952,29712,23454,6258,Small Business,UPI
+ORD-1095,2026-09-11,Jacket,Clothing,Indore,4,2689,10756,7008,3748,Consumer,UPI
+ORD-1096,2026-07-08,Jacket,Clothing,Delhi,7,3135,21945,11172,10773,Consumer,Debit Card
+ORD-1097,2025-12-21,Desk Lamp,Stationery,Kolkata,6,1134,6804,3834,2970,Consumer,UPI
+ORD-1098,2025-08-04,Water Bottle,Home & Kitchen,Delhi,1,425,425,212,213,Corporate,UPI
+ORD-1099,2026-12-02,Electric Kettle,Home & Kitchen,Mumbai,8,1598,12784,7248,5536,Small Business,UPI
+ORD-1100,2025-06-03,Electric Kettle,Home & Kitchen,Bengaluru,8,1525,12200,7480,4720,Corporate,UPI
+ORD-1101,2025-01-02,Keyboard,Electronics,Mumbai,3,1121,3363,2289,1074,Corporate,Cash
+ORD-1102,2026-02-25,Sneakers,Clothing,Hyderabad,4,2411,9644,6260,3384,Small Business,Net Banking
+ORD-1103,2025-11-01,Jacket,Clothing,Hyderabad,2,2866,5732,3090,2642,Small Business,Credit Card
+ORD-1104,2025-07-29,Water Bottle,Home & Kitchen,Bhopal,1,500,500,215,285,Consumer,UPI
+ORD-1105,2026-09-01,Mixer Grinder,Home & Kitchen,Indore,5,3100,15500,10440,5060,Consumer,UPI
+ORD-1106,2025-06-14,Jacket,Clothing,Delhi,2,2706,5412,3244,2168,Consumer,UPI
+ORD-1107,2025-01-21,Notebook Pack,Stationery,Pune,1,253,253,110,143,Consumer,Cash
+ORD-1108,2026-10-15,Desk Organizer,Stationery,Delhi,3,485,1455,747,708,Corporate,UPI
+ORD-1109,2026-09-09,Mixer Grinder,Home & Kitchen,Jaipur,8,2914,23312,17888,5424,Consumer,UPI
+ORD-1110,2026-08-07,Wireless Mouse,Electronics,Bhopal,8,586,4688,2968,1720,Consumer,Debit Card
+ORD-1111,2025-12-19,Wireless Mouse,Electronics,Bhopal,5,669,3345,2060,1285,Small Business,Debit Card
+ORD-1112,2025-06-27,Bluetooth Speaker,Electronics,Kolkata,7,2612,18284,10087,8197,Consumer,Debit Card
+ORD-1113,2026-01-27,Notebook Pack,Stationery,Jaipur,3,270,810,321,489,Corporate,UPI
+ORD-1114,2026-06-10,Storage Box,Home & Kitchen,Pune,3,642,1926,1053,873,Consumer,UPI
+ORD-1115,2025-03-30,Backpack,Clothing,Chennai,6,1381,8286,4194,4092,Corporate,UPI
+ORD-1116,2025-03-28,USB Drive,Electronics,Kolkata,6,516,3096,1800,1296,Consumer,UPI
+ORD-1117,2025-03-07,Desk Organizer,Stationery,Chennai,5,464,2320,1385,935,Consumer,Debit Card
+ORD-1118,2025-09-03,USB Drive,Electronics,Hyderabad,1,567,567,290,277,Small Business,UPI
+ORD-1119,2026-03-19,T-Shirt,Clothing,Hyderabad,2,655,1310,576,734,Corporate,Credit Card
+ORD-1120,2026-05-28,Jacket,Clothing,Kolkata,6,2869,17214,10308,6906,Consumer,Credit Card
+ORD-1121,2026-11-02,Wireless Mouse,Electronics,Bhopal,7,659,4613,2688,1925,Small Business,Credit Card
+ORD-1122,2026-05-02,Jacket,Clothing,Indore,2,3112,6224,3130,3094,Small Business,Net Banking
+ORD-1123,2026-04-07,Keyboard,Electronics,Pune,4,1274,5096,3056,2040,Consumer,Debit Card
+ORD-1124,2026-07-10,Jacket,Clothing,Kolkata,7,2871,20097,10822,9275,Small Business,Cash
+ORD-1125,2025-05-31,Wireless Mouse,Electronics,Kolkata,2,691,1382,720,662,Consumer,Debit Card
+ORD-1126,2026-02-12,Office Chair,Stationery,Bengaluru,4,5045,20180,15056,5124,Consumer,Debit Card
+ORD-1127,2025-09-16,Desk Organizer,Stationery,Pune,4,472,1888,1020,868,Consumer,UPI
+ORD-1128,2025-05-22,T-Shirt,Clothing,Bhopal,3,666,1998,864,1134,Corporate,Cash
+ORD-1129,2025-02-10,Headphones,Electronics,Delhi,2,1694,3388,2168,1220,Consumer,UPI
+ORD-1130,2026-09-23,Water Bottle,Home & Kitchen,Indore,8,470,3760,1840,1920,Consumer,UPI
+ORD-1131,2026-03-15,Jeans,Clothing,Kolkata,8,1757,14056,7328,6728,Small Business,UPI
+ORD-1132,2026-08-06,Bluetooth Speaker,Electronics,Chennai,3,2452,7356,4209,3147,Corporate,Credit Card
+ORD-1133,2025-09-25,Wireless Mouse,Electronics,Bengaluru,3,608,1824,1236,588,Corporate,UPI
+ORD-1134,2025-01-31,Electric Kettle,Home & Kitchen,Mumbai,4,1601,6404,3756,2648,Small Business,UPI
+ORD-1135,2026-03-18,Office Chair,Stationery,Indore,1,4983,4983,3905,1078,Consumer,Credit Card
+ORD-1136,2026-06-18,Bluetooth Speaker,Electronics,Pune,6,2610,15660,9540,6120,Consumer,UPI
+ORD-1137,2025-01-03,Keyboard,Electronics,Jaipur,2,1328,2656,1530,1126,Consumer,Credit Card
+ORD-1138,2025-09-14,Mixer Grinder,Home & Kitchen,Indore,5,3186,15930,10585,5345,Small Business,Credit Card
+ORD-1139,2025-04-28,Notebook Pack,Stationery,Mumbai,2,255,510,210,300,Consumer,UPI
+ORD-1140,2026-11-25,Notebook Pack,Stationery,Delhi,3,258,774,327,447,Consumer,UPI
+ORD-1141,2026-08-23,Notebook Pack,Stationery,Indore,7,266,1862,763,1099,Small Business,UPI
+ORD-1142,2025-02-08,Bluetooth Speaker,Electronics,Jaipur,3,2579,7737,4587,3150,Corporate,UPI
+ORD-1143,2026-01-30,Desk Organizer,Stationery,Kolkata,4,520,2080,956,1124,Consumer,UPI
+ORD-1144,2025-12-21,Storage Box,Home & Kitchen,Pune,2,653,1306,776,530,Small Business,UPI
+ORD-1145,2025-02-22,Sneakers,Clothing,Delhi,4,2508,10032,5892,4140,Small Business,UPI
+ORD-1146,2026-12-07,Wireless Mouse,Electronics,Delhi,6,706,4236,2166,2070,Small Business,Debit Card
+ORD-1147,2025-09-15,Desk Organizer,Stationery,Kolkata,5,523,2615,1260,1355,Consumer,Debit Card
+ORD-1148,2026-06-02,Electric Kettle,Home & Kitchen,Kolkata,5,1588,7940,4505,3435,Consumer,Debit Card
+ORD-1149,2026-08-14,Storage Box,Home & Kitchen,Bhopal,4,698,2792,1428,1364,Corporate,Debit Card
+ORD-1150,2025-04-26,Jeans,Clothing,Jaipur,1,1555,1555,809,746,Small Business,UPI
+ORD-1151,2025-07-20,T-Shirt,Clothing,Mumbai,2,576,1152,566,586,Corporate,Net Banking
+ORD-1152,2026-02-20,Bluetooth Speaker,Electronics,Hyderabad,5,2530,12650,8045,4605,Consumer,Debit Card
+ORD-1153,2026-01-24,Storage Box,Home & Kitchen,Bhopal,8,692,5536,3128,2408,Consumer,Cash
+ORD-1154,2025-08-23,Jeans,Clothing,Pune,4,1769,7076,3592,3484,Consumer,Credit Card
+ORD-1155,2026-11-13,Backpack,Clothing,Kolkata,3,1240,3720,2304,1416,Small Business,Net Banking
+ORD-1156,2026-03-24,Backpack,Clothing,Delhi,7,1388,9716,5026,4690,Consumer,Debit Card
+ORD-1157,2025-07-24,Keyboard,Electronics,Mumbai,3,1235,3705,2130,1575,Small Business,Cash
+ORD-1158,2025-04-06,Keyboard,Electronics,Chennai,1,1169,1169,754,415,Consumer,Cash
+ORD-1159,2026-11-07,Wireless Mouse,Electronics,Indore,4,728,2912,1484,1428,Consumer,Debit Card
+ORD-1160,2026-02-25,Pen Set,Stationery,Jaipur,8,165,1320,528,792,Consumer,Cash
+ORD-1161,2025-04-22,Jacket,Clothing,Delhi,1,3033,3033,1565,1468,Corporate,Credit Card
+ORD-1162,2025-01-23,Sneakers,Clothing,Bengaluru,6,2684,16104,9396,6708,Consumer,Debit Card
+ORD-1163,2025-05-30,Pen Set,Stationery,Bhopal,3,180,540,207,333,Corporate,Credit Card
+ORD-1164,2025-10-09,Sneakers,Clothing,Pune,7,2594,18158,10017,8141,Corporate,Cash
+ORD-1165,2026-10-16,Mixer Grinder,Home & Kitchen,Bhopal,8,2981,23848,19088,4760,Consumer,Credit Card
+ORD-1166,2026-08-31,Headphones,Electronics,Jaipur,1,1620,1620,1069,551,Consumer,Debit Card
+ORD-1167,2025-07-11,Pen Set,Stationery,Chennai,2,168,336,148,188,Consumer,Cash
+ORD-1168,2025-08-22,Headphones,Electronics,Jaipur,4,1912,7648,4152,3496,Consumer,Cash
+ORD-1169,2026-04-09,Mixer Grinder,Home & Kitchen,Jaipur,3,3034,9102,6435,2667,Consumer,UPI
+ORD-1170,2026-05-15,Wireless Mouse,Electronics,Kolkata,2,703,1406,768,638,Consumer,Debit Card
+ORD-1171,2026-11-14,Electric Kettle,Home & Kitchen,Chennai,4,1639,6556,3872,2684,Consumer,UPI
+ORD-1172,2026-06-17,Backpack,Clothing,Bengaluru,3,1380,4140,2184,1956,Small Business,Debit Card
+ORD-1173,2026-03-19,Headphones,Electronics,Mumbai,1,1858,1858,1078,780,Consumer,Cash
+ORD-1174,2025-04-05,Pen Set,Stationery,Bengaluru,5,177,885,335,550,Consumer,Debit Card
+ORD-1175,2026-03-04,Backpack,Clothing,Chennai,1,1170,1170,687,483,Corporate,UPI
+ORD-1176,2025-12-05,Notebook Pack,Stationery,Bhopal,4,251,1004,472,532,Consumer,Debit Card
+ORD-1177,2025-10-24,Keyboard,Electronics,Mumbai,6,1137,6822,4044,2778,Consumer,UPI
+ORD-1178,2025-06-24,USB Drive,Electronics,Bhopal,7,534,3738,2051,1687,Consumer,UPI
+ORD-1179,2026-05-15,Jacket,Clothing,Bhopal,2,3067,6134,3526,2608,Consumer,UPI
+ORD-1180,2025-03-15,Jacket,Clothing,Chennai,1,3045,3045,1717,1328,Consumer,Net Banking
+ORD-1181,2025-03-03,Keyboard,Electronics,Bengaluru,4,1166,4664,3088,1576,Small Business,UPI
+ORD-1182,2026-11-14,Pen Set,Stationery,Pune,4,182,728,300,428,Consumer,Debit Card
+ORD-1183,2026-07-25,USB Drive,Electronics,Chennai,3,518,1554,843,711,Corporate,Credit Card
+ORD-1184,2026-07-27,Cookware Set,Home & Kitchen,Kolkata,4,2702,10808,7264,3544,Consumer,UPI
+ORD-1185,2025-09-08,Electric Kettle,Home & Kitchen,Bengaluru,5,1502,7510,4615,2895,Consumer,UPI
+ORD-1186,2026-11-23,Cookware Set,Home & Kitchen,Pune,1,2435,2435,1761,674,Consumer,Debit Card
+ORD-1187,2025-05-10,Jacket,Clothing,Bengaluru,3,3029,9087,5289,3798,Corporate,UPI
+ORD-1188,2026-11-30,Desk Lamp,Stationery,Bhopal,4,1214,4856,2632,2224,Consumer,Debit Card
+ORD-1189,2025-06-20,T-Shirt,Clothing,Delhi,1,638,638,317,321,Consumer,UPI
+ORD-1190,2026-08-31,Backpack,Clothing,Bengaluru,3,1421,4263,2115,2148,Consumer,UPI
+ORD-1191,2025-02-24,T-Shirt,Clothing,Kolkata,4,611,2444,1288,1156,Small Business,UPI
+ORD-1192,2025-10-06,Backpack,Clothing,Chennai,8,1277,10216,5392,4824,Consumer,Debit Card
+ORD-1193,2025-04-02,Office Chair,Stationery,Delhi,5,5166,25830,18115,7715,Consumer,Cash
+ORD-1194,2025-02-17,Notebook Pack,Stationery,Bhopal,3,242,726,351,375,Consumer,Credit Card
+ORD-1195,2026-07-19,Jacket,Clothing,Hyderabad,2,2932,5864,3234,2630,Consumer,Credit Card
+ORD-1196,2025-12-18,Electric Kettle,Home & Kitchen,Pune,2,1396,2792,1710,1082,Consumer,Net Banking
+ORD-1197,2026-02-20,Mixer Grinder,Home & Kitchen,Hyderabad,7,3566,24962,14693,10269,Small Business,Debit Card
+ORD-1198,2025-09-21,Water Bottle,Home & Kitchen,Kolkata,4,409,1636,924,712,Small Business,UPI
+ORD-1199,2025-08-11,Jacket,Clothing,Kolkata,3,3076,9228,4590,4638,Small Business,UPI
+ORD-1200,2025-02-19,Wireless Mouse,Electronics,Kolkata,7,607,4249,2744,1505,Corporate,Credit Card
+ORD-1201,2026-07-19,Electric Kettle,Home & Kitchen,Indore,1,1670,1670,873,797,Consumer,Net Banking
+ORD-1202,2025-04-01,USB Drive,Electronics,Kolkata,7,581,4067,2212,1855,Small Business,Net Banking
+ORD-1203,2026-11-21,Bluetooth Speaker,Electronics,Chennai,7,2448,17136,10570,6566,Small Business,Debit Card
+ORD-1204,2025-05-20,Cookware Set,Home & Kitchen,Pune,4,2561,10244,6648,3596,Consumer,UPI
+ORD-1205,2025-03-03,Sneakers,Clothing,Bhopal,4,2651,10604,5904,4700,Consumer,UPI
+ORD-1206,2026-09-14,Desk Lamp,Stationery,Kolkata,2,1115,2230,1390,840,Consumer,UPI
+ORD-1207,2025-09-18,Bluetooth Speaker,Electronics,Kolkata,1,2263,2263,1516,747,Consumer,Debit Card
+ORD-1208,2026-03-23,Headphones,Electronics,Kolkata,7,1865,13055,8001,5054,Consumer,UPI
+ORD-1209,2025-08-21,Headphones,Electronics,Jaipur,4,1994,7976,4236,3740,Consumer,UPI
+ORD-1210,2026-07-31,Water Bottle,Home & Kitchen,Mumbai,6,472,2832,1368,1464,Corporate,UPI
+ORD-1211,2026-01-15,Office Chair,Stationery,Bengaluru,2,4803,9606,7398,2208,Consumer,Credit Card
+ORD-1212,2026-11-26,Notebook Pack,Stationery,Bhopal,4,251,1004,436,568,Corporate,UPI
+ORD-1213,2025-12-19,Sneakers,Clothing,Chennai,1,2678,2678,1443,1235,Consumer,UPI
+ORD-1214,2025-11-22,Office Chair,Stationery,Hyderabad,6,5574,33444,21942,11502,Small Business,Debit Card
+ORD-1215,2026-05-19,Cookware Set,Home & Kitchen,Pune,6,2724,16344,10950,5394,Consumer,Cash
+ORD-1216,2026-03-03,Water Bottle,Home & Kitchen,Jaipur,6,451,2706,1320,1386,Consumer,UPI
+ORD-1217,2026-02-07,T-Shirt,Clothing,Indore,6,658,3948,1734,2214,Small Business,UPI
+ORD-1218,2026-06-04,Keyboard,Electronics,Jaipur,3,1220,3660,2292,1368,Corporate,UPI
+ORD-1219,2025-06-27,Storage Box,Home & Kitchen,Pune,4,653,2612,1464,1148,Consumer,Debit Card
+ORD-1220,2026-02-20,T-Shirt,Clothing,Jaipur,1,604,604,314,290,Small Business,Credit Card
+ORD-1221,2025-06-15,Pen Set,Stationery,Delhi,2,176,352,132,220,Consumer,UPI
+ORD-1222,2025-01-11,T-Shirt,Clothing,Delhi,3,576,1728,846,882,Consumer,Credit Card
+ORD-1223,2026-03-25,Headphones,Electronics,Hyderabad,7,1988,13916,7560,6356,Small Business,Net Banking
+ORD-1224,2025-09-14,Jacket,Clothing,Delhi,8,3080,24640,13816,10824,Consumer,UPI
+ORD-1225,2026-06-30,Cookware Set,Home & Kitchen,Bengaluru,4,2573,10292,6876,3416,Small Business,UPI
+ORD-1226,2026-04-22,Wireless Mouse,Electronics,Chennai,7,706,4942,2947,1995,Small Business,UPI
+ORD-1227,2025-11-05,Storage Box,Home & Kitchen,Pune,3,723,2169,1221,948,Corporate,UPI
+ORD-1228,2026-07-01,Keyboard,Electronics,Delhi,2,1095,2190,1544,646,Small Business,Debit Card
+ORD-1229,2026-10-20,USB Drive,Electronics,Kolkata,2,593,1186,578,608,Consumer,Debit Card
+ORD-1230,2026-02-06,Desk Organizer,Stationery,Mumbai,2,480,960,558,402,Consumer,Credit Card
+ORD-1231,2026-06-11,USB Drive,Electronics,Chennai,7,588,4116,2058,2058,Consumer,UPI
+ORD-1232,2026-10-03,Jeans,Clothing,Bengaluru,8,1454,11632,6480,5152,Small Business,UPI
+ORD-1233,2025-05-04,Mixer Grinder,Home & Kitchen,Indore,6,3142,18852,12828,6024,Consumer,Credit Card
+ORD-1234,2025-04-28,Desk Organizer,Stationery,Delhi,6,526,3156,1680,1476,Consumer,Net Banking
+ORD-1235,2025-10-23,Bluetooth Speaker,Electronics,Delhi,6,2558,15348,8418,6930,Consumer,UPI
+ORD-1236,2026-01-20,Mixer Grinder,Home & Kitchen,Chennai,3,3440,10320,7191,3129,Consumer,UPI
+ORD-1237,2026-10-26,Keyboard,Electronics,Mumbai,2,1329,2658,1418,1240,Small Business,Credit Card
+ORD-1238,2025-04-25,Wireless Mouse,Electronics,Mumbai,2,676,1352,816,536,Small Business,Cash
+ORD-1239,2026-01-22,Notebook Pack,Stationery,Pune,2,228,456,232,224,Corporate,Cash
+ORD-1240,2026-11-28,Wireless Mouse,Electronics,Delhi,7,719,5033,2828,2205,Small Business,Credit Card
+ORD-1241,2025-10-30,T-Shirt,Clothing,Indore,7,639,4473,2030,2443,Consumer,Credit Card
+ORD-1242,2026-11-18,Cookware Set,Home & Kitchen,Kolkata,5,2566,12830,8890,3940,Consumer,Debit Card
+ORD-1243,2025-11-21,Jeans,Clothing,Kolkata,5,1506,7530,4450,3080,Corporate,Net Banking
+ORD-1244,2025-02-20,Pen Set,Stationery,Kolkata,3,187,561,210,351,Consumer,Credit Card
+ORD-1245,2026-03-12,Notebook Pack,Stationery,Kolkata,3,268,804,324,480,Small Business,UPI
+ORD-1246,2026-10-30,Jeans,Clothing,Chennai,3,1653,4959,2616,2343,Consumer,UPI
+ORD-1247,2025-11-20,Jeans,Clothing,Pune,5,1614,8070,3950,4120,Small Business,UPI
+ORD-1248,2026-01-20,Cookware Set,Home & Kitchen,Mumbai,8,2369,18952,14144,4808,Small Business,Debit Card
+ORD-1249,2026-07-25,Pen Set,Stationery,Mumbai,2,183,366,146,220,Consumer,UPI
+ORD-1250,2026-10-25,Desk Organizer,Stationery,Bengaluru,6,520,3120,1620,1500,Consumer,Credit Card
+ORD-1251,2025-02-11,Jeans,Clothing,Pune,2,1753,3506,1784,1722,Corporate,UPI
+ORD-1252,2026-08-15,Notebook Pack,Stationery,Indore,8,276,2208,856,1352,Consumer,UPI
+ORD-1253,2025-01-22,Keyboard,Electronics,Indore,1,1341,1341,671,670,Small Business,Debit Card
+ORD-1254,2025-11-11,T-Shirt,Clothing,Bengaluru,6,656,3936,1842,2094,Corporate,Credit Card
+ORD-1255,2026-07-12,Water Bottle,Home & Kitchen,Mumbai,4,422,1688,964,724,Consumer,UPI
+ORD-1256,2026-09-22,Office Chair,Stationery,Bhopal,3,5465,16395,11733,4662,Corporate,UPI
+ORD-1257,2026-12-05,Headphones,Electronics,Bengaluru,6,1980,11880,6270,5610,Consumer,Debit Card
+ORD-1258,2025-08-22,Jacket,Clothing,Hyderabad,5,2904,14520,7770,6750,Corporate,Debit Card
+ORD-1259,2026-12-13,USB Drive,Electronics,Mumbai,4,544,2176,1120,1056,Consumer,Debit Card
+ORD-1260,2026-11-18,Bluetooth Speaker,Electronics,Delhi,7,2448,17136,10941,6195,Consumer,Debit Card
+ORD-1261,2026-12-15,Desk Lamp,Stationery,Jaipur,4,1118,4472,2644,1828,Consumer,Credit Card
+ORD-1262,2026-11-23,Cookware Set,Home & Kitchen,Kolkata,8,2622,20976,13528,7448,Consumer,UPI
+ORD-1263,2025-09-19,Wireless Mouse,Electronics,Jaipur,1,585,585,386,199,Corporate,UPI
+ORD-1264,2025-10-14,Backpack,Clothing,Hyderabad,2,1439,2878,1364,1514,Consumer,Debit Card
+ORD-1265,2026-11-06,Mixer Grinder,Home & Kitchen,Bengaluru,7,3042,21294,16772,4522,Corporate,Cash
+ORD-1266,2026-05-03,Desk Lamp,Stationery,Mumbai,2,1059,2118,1248,870,Corporate,Net Banking
+ORD-1267,2025-10-15,Notebook Pack,Stationery,Kolkata,5,260,1300,580,720,Consumer,Credit Card
+ORD-1268,2025-11-17,Pen Set,Stationery,Kolkata,3,179,537,225,312,Small Business,Cash
+ORD-1269,2025-05-05,Wireless Mouse,Electronics,Bengaluru,3,663,1989,1182,807,Corporate,Credit Card
+ORD-1270,2025-11-04,Backpack,Clothing,Indore,3,1265,3795,2031,1764,Small Business,Credit Card
+ORD-1271,2026-11-28,Wireless Mouse,Electronics,Pune,7,664,4648,2520,2128,Consumer,Debit Card
+ORD-1272,2026-07-29,USB Drive,Electronics,Bhopal,1,502,502,304,198,Small Business,UPI
+ORD-1273,2025-11-19,Jeans,Clothing,Chennai,4,1596,6384,3168,3216,Small Business,UPI
+ORD-1274,2026-10-03,Headphones,Electronics,Mumbai,8,1838,14704,8160,6544,Corporate,Debit Card
+ORD-1275,2026-10-20,Backpack,Clothing,Delhi,8,1311,10488,5576,4912,Consumer,UPI
+ORD-1276,2025-08-21,Wireless Mouse,Electronics,Delhi,3,687,2061,1080,981,Corporate,Debit Card
+ORD-1277,2026-09-10,Jacket,Clothing,Delhi,7,2958,20706,10815,9891,Corporate,UPI
+ORD-1278,2025-03-01,Bluetooth Speaker,Electronics,Indore,2,2400,4800,2958,1842,Small Business,Net Banking
+ORD-1279,2026-01-06,USB Drive,Electronics,Kolkata,8,497,3976,2560,1416,Consumer,Cash
+ORD-1280,2026-07-18,Notebook Pack,Stationery,Bhopal,8,278,2224,888,1336,Small Business,Debit Card
+ORD-1281,2026-04-19,Jacket,Clothing,Jaipur,4,2872,11488,6236,5252,Consumer,Debit Card
+ORD-1282,2026-10-25,Desk Organizer,Stationery,Kolkata,4,506,2024,1008,1016,Corporate,Credit Card
+ORD-1283,2026-01-08,Keyboard,Electronics,Jaipur,2,1202,2404,1542,862,Consumer,Cash
+ORD-1284,2025-12-07,Water Bottle,Home & Kitchen,Kolkata,7,429,3003,1638,1365,Consumer,Debit Card
+ORD-1285,2026-09-05,Desk Organizer,Stationery,Pune,2,460,920,534,386,Consumer,Credit Card
+ORD-1286,2026-06-07,T-Shirt,Clothing,Bengaluru,3,584,1752,951,801,Small Business,Credit Card
+ORD-1287,2026-05-08,Pen Set,Stationery,Delhi,6,167,1002,444,558,Consumer,UPI
+ORD-1288,2025-05-30,T-Shirt,Clothing,Delhi,1,578,578,283,295,Consumer,Credit Card
+ORD-1289,2025-08-23,Headphones,Electronics,Hyderabad,1,1863,1863,1058,805,Consumer,UPI
+ORD-1290,2025-01-05,Keyboard,Electronics,Pune,4,1184,4736,3024,1712,Consumer,Debit Card
+ORD-1291,2026-06-11,USB Drive,Electronics,Indore,5,537,2685,1480,1205,Corporate,Net Banking
+ORD-1292,2026-07-04,Bluetooth Speaker,Electronics,Jaipur,5,2563,12815,7240,5575,Corporate,Net Banking
+ORD-1293,2026-01-18,Office Chair,Stationery,Indore,1,5189,5189,3728,1461,Consumer,Net Banking
+ORD-1294,2025-01-03,Wireless Mouse,Electronics,Delhi,4,705,2820,1516,1304,Small Business,Credit Card
+ORD-1295,2026-07-18,Keyboard,Electronics,Bengaluru,1,1330,1330,693,637,Consumer,Credit Card
+ORD-1296,2026-09-21,Office Chair,Stationery,Bengaluru,5,5791,28955,17785,11170,Small Business,Credit Card
+ORD-1297,2026-10-14,Headphones,Electronics,Kolkata,7,1774,12418,7595,4823,Consumer,UPI
+ORD-1298,2025-11-27,Headphones,Electronics,Indore,4,1699,6796,4444,2352,Corporate,UPI
+ORD-1299,2026-04-12,Cookware Set,Home & Kitchen,Pune,3,2750,8250,5073,3177,Small Business,Debit Card
+ORD-1300,2026-02-08,Wireless Mouse,Electronics,Delhi,8,634,5072,2888,2184,Consumer,UPI
+ORD-1301,2025-06-11,Jeans,Clothing,Hyderabad,2,1724,3448,1818,1630,Corporate,Debit Card
+ORD-1302,2026-08-13,Desk Organizer,Stationery,Bengaluru,3,468,1404,783,621,Consumer,Debit Card
+ORD-1303,2026-11-06,Wireless Mouse,Electronics,Indore,8,623,4984,2888,2096,Consumer,UPI
+ORD-1304,2025-10-26,Keyboard,Electronics,Pune,3,1131,3393,2118,1275,Consumer,UPI
+ORD-1305,2026-03-05,USB Drive,Electronics,Kolkata,1,519,519,312,207,Small Business,Credit Card
+ORD-1306,2026-06-08,Electric Kettle,Home & Kitchen,Chennai,3,1605,4815,2814,2001,Small Business,Credit Card
+ORD-1307,2025-12-18,Sneakers,Clothing,Bhopal,7,2323,16261,10850,5411,Small Business,Cash
+ORD-1308,2026-06-12,Keyboard,Electronics,Jaipur,6,1089,6534,4506,2028,Corporate,Cash
+ORD-1309,2026-04-16,USB Drive,Electronics,Delhi,3,545,1635,834,801,Consumer,Credit Card
+ORD-1310,2026-10-17,Water Bottle,Home & Kitchen,Delhi,8,432,3456,1952,1504,Consumer,Credit Card
+ORD-1311,2026-07-02,Cookware Set,Home & Kitchen,Pune,3,2628,7884,4815,3069,Corporate,Credit Card
+ORD-1312,2025-12-21,Desk Lamp,Stationery,Kolkata,3,1225,3675,2040,1635,Small Business,UPI
+ORD-1313,2025-08-15,Cookware Set,Home & Kitchen,Mumbai,2,2808,5616,3446,2170,Small Business,UPI
+ORD-1314,2025-05-09,Jeans,Clothing,Chennai,6,1461,8766,5178,3588,Consumer,Credit Card
+ORD-1315,2025-07-06,Wireless Mouse,Electronics,Chennai,6,602,3612,2502,1110,Consumer,UPI
+ORD-1316,2026-05-24,Jeans,Clothing,Indore,6,1596,9576,4818,4758,Small Business,Credit Card
+ORD-1317,2026-10-04,Pen Set,Stationery,Indore,4,199,796,260,536,Small Business,Net Banking
+ORD-1318,2025-08-08,Mixer Grinder,Home & Kitchen,Indore,3,3199,9597,6660,2937,Small Business,UPI
+ORD-1319,2025-03-15,Sneakers,Clothing,Pune,1,2180,2180,1486,694,Corporate,UPI
+ORD-1320,2026-08-31,Desk Lamp,Stationery,Pune,6,1202,7212,3672,3540,Consumer,Credit Card
+ORD-1321,2026-04-20,Bluetooth Speaker,Electronics,Pune,1,2355,2355,1441,914,Consumer,UPI
+ORD-1322,2026-12-14,Jeans,Clothing,Jaipur,4,1562,6248,3420,2828,Consumer,Debit Card
+ORD-1323,2025-09-09,Pen Set,Stationery,Bhopal,5,198,990,365,625,Consumer,Debit Card
+ORD-1324,2025-01-22,Desk Lamp,Stationery,Indore,4,1012,4048,2624,1424,Corporate,Credit Card
+ORD-1325,2025-11-15,Backpack,Clothing,Jaipur,7,1350,9450,5131,4319,Small Business,Cash
+ORD-1326,2026-06-20,Wireless Mouse,Electronics,Hyderabad,5,616,3080,2060,1020,Consumer,UPI
+ORD-1327,2025-12-20,Storage Box,Home & Kitchen,Chennai,6,661,3966,2130,1836,Corporate,UPI
+ORD-1328,2025-06-03,Wireless Mouse,Electronics,Pune,8,686,5488,3176,2312,Consumer,UPI
+ORD-1329,2026-12-07,Sneakers,Clothing,Kolkata,1,2163,2163,1503,660,Corporate,Credit Card
+ORD-1330,2026-02-04,Electric Kettle,Home & Kitchen,Delhi,4,1457,5828,3612,2216,Corporate,Cash
+ORD-1331,2026-06-29,Desk Lamp,Stationery,Pune,1,1083,1083,617,466,Consumer,UPI
+ORD-1332,2026-11-12,Backpack,Clothing,Bhopal,4,1433,5732,2664,3068,Consumer,UPI
+ORD-1333,2025-04-06,Keyboard,Electronics,Bengaluru,8,1135,9080,5480,3600,Consumer,Debit Card
+ORD-1334,2025-03-10,Mixer Grinder,Home & Kitchen,Hyderabad,7,2978,20846,15568,5278,Small Business,Credit Card
+ORD-1335,2026-01-05,Sneakers,Clothing,Jaipur,1,2250,2250,1350,900,Consumer,Debit Card
+ORD-1336,2025-08-03,Bluetooth Speaker,Electronics,Bhopal,7,2601,18207,9807,8400,Consumer,Cash
+ORD-1337,2026-09-25,Headphones,Electronics,Delhi,5,1789,8945,5655,3290,Consumer,Net Banking
+ORD-1338,2025-03-12,Headphones,Electronics,Chennai,7,1640,11480,7532,3948,Corporate,Debit Card
+ORD-1339,2025-07-09,Bluetooth Speaker,Electronics,Delhi,4,2354,9416,6020,3396,Consumer,UPI
+ORD-1340,2025-06-01,Bluetooth Speaker,Electronics,Hyderabad,3,2239,6717,4767,1950,Consumer,Debit Card
+ORD-1341,2025-03-23,Notebook Pack,Stationery,Bhopal,2,233,466,202,264,Corporate,Net Banking
+ORD-1342,2025-09-03,Keyboard,Electronics,Jaipur,6,1099,6594,4386,2208,Consumer,UPI
+ORD-1343,2025-12-26,T-Shirt,Clothing,Indore,8,574,4592,2280,2312,Corporate,Debit Card
+ORD-1344,2025-05-26,Sneakers,Clothing,Mumbai,7,2631,18417,10647,7770,Corporate,UPI
+ORD-1345,2025-12-23,Cookware Set,Home & Kitchen,Delhi,8,2730,21840,14632,7208,Consumer,Credit Card
+ORD-1346,2026-08-31,Keyboard,Electronics,Kolkata,2,1219,2438,1340,1098,Consumer,UPI
+ORD-1347,2025-03-17,Backpack,Clothing,Bhopal,1,1427,1427,746,681,Corporate,Debit Card
+ORD-1348,2025-12-01,T-Shirt,Clothing,Pune,7,635,4445,2128,2317,Corporate,Net Banking
+ORD-1349,2025-09-29,T-Shirt,Clothing,Kolkata,6,598,3588,1872,1716,Consumer,UPI
+ORD-1350,2025-12-11,Mixer Grinder,Home & Kitchen,Delhi,4,3282,13128,8352,4776,Corporate,Debit Card
+ORD-1351,2026-07-25,Sneakers,Clothing,Hyderabad,6,2499,14994,9102,5892,Consumer,Debit Card
+ORD-1352,2026-02-01,Wireless Mouse,Electronics,Hyderabad,3,660,1980,1239,741,Consumer,Debit Card
+ORD-1353,2026-11-18,Wireless Mouse,Electronics,Bengaluru,6,703,4218,2376,1842,Consumer,Credit Card
+ORD-1354,2025-08-24,Notebook Pack,Stationery,Bhopal,6,254,1524,648,876,Consumer,UPI
+ORD-1355,2026-11-06,Electric Kettle,Home & Kitchen,Indore,8,1517,12136,6896,5240,Consumer,Cash
+ORD-1356,2026-10-22,Electric Kettle,Home & Kitchen,Hyderabad,7,1615,11305,5908,5397,Small Business,Credit Card
+ORD-1357,2026-12-09,Bluetooth Speaker,Electronics,Bengaluru,8,2627,21016,12040,8976,Consumer,Cash
+ORD-1358,2025-12-22,Water Bottle,Home & Kitchen,Chennai,1,473,473,247,226,Consumer,UPI
+ORD-1359,2026-09-21,Office Chair,Stationery,Delhi,8,5289,42312,30272,12040,Consumer,UPI
+ORD-1360,2025-01-15,USB Drive,Electronics,Mumbai,2,596,1192,566,626,Consumer,UPI
+ORD-1361,2025-07-28,Keyboard,Electronics,Kolkata,5,1177,5885,3675,2210,Consumer,Net Banking
+ORD-1362,2026-03-17,Desk Lamp,Stationery,Hyderabad,7,1143,8001,4634,3367,Corporate,UPI
+ORD-1363,2025-08-24,Desk Lamp,Stationery,Bhopal,5,1179,5895,3185,2710,Consumer,Credit Card
+ORD-1364,2026-09-26,Cookware Set,Home & Kitchen,Pune,3,2483,7449,5121,2328,Small Business,UPI
+ORD-1365,2025-03-19,Electric Kettle,Home & Kitchen,Hyderabad,3,1529,4587,2700,1887,Small Business,UPI
+ORD-1366,2026-09-16,Backpack,Clothing,Bhopal,1,1245,1245,716,529,Corporate,Debit Card
+ORD-1367,2025-12-07,Jeans,Clothing,Bhopal,5,1653,8265,4180,4085,Consumer,Debit Card
+ORD-1368,2025-12-06,Pen Set,Stationery,Chennai,1,184,184,73,111,Consumer,Debit Card
+ORD-1369,2025-09-29,Backpack,Clothing,Bhopal,7,1205,8435,5383,3052,Small Business,UPI
+ORD-1370,2025-05-27,Keyboard,Electronics,Indore,1,1198,1198,701,497,Consumer,Credit Card
+ORD-1371,2026-08-08,Sneakers,Clothing,Mumbai,8,2505,20040,10904,9136,Small Business,UPI
+ORD-1372,2026-08-21,Electric Kettle,Home & Kitchen,Hyderabad,8,1664,13312,7096,6216,Consumer,Cash
+ORD-1373,2026-07-16,Wireless Mouse,Electronics,Hyderabad,2,673,1346,746,600,Consumer,Cash
+ORD-1374,2025-04-07,Desk Organizer,Stationery,Delhi,4,535,2140,1000,1140,Consumer,Cash
+ORD-1375,2025-09-08,Desk Lamp,Stationery,Mumbai,8,1202,9616,5584,4032,Small Business,Debit Card
+ORD-1376,2026-04-23,Storage Box,Home & Kitchen,Mumbai,5,683,3415,1835,1580,Consumer,Credit Card
+ORD-1377,2025-06-22,Desk Organizer,Stationery,Delhi,6,507,3042,1542,1500,Consumer,Cash
+ORD-1378,2025-07-24,USB Drive,Electronics,Chennai,6,587,3522,1824,1698,Consumer,Cash
+ORD-1379,2025-02-17,Backpack,Clothing,Kolkata,7,1360,9520,5320,4200,Consumer,Cash
+ORD-1380,2025-10-20,T-Shirt,Clothing,Bengaluru,4,662,2648,1180,1468,Consumer,UPI
+ORD-1381,2025-05-11,Office Chair,Stationery,Delhi,4,5131,20524,14200,6324,Small Business,Cash
+ORD-1382,2026-02-09,USB Drive,Electronics,Delhi,5,552,2760,1525,1235,Consumer,Credit Card
+ORD-1383,2026-05-12,Jeans,Clothing,Jaipur,5,1606,8030,4465,3565,Consumer,Cash
+ORD-1384,2026-07-14,Pen Set,Stationery,Jaipur,2,185,370,136,234,Consumer,Debit Card
+ORD-1385,2025-02-13,Headphones,Electronics,Chennai,5,1996,9980,5295,4685,Small Business,Cash
+ORD-1386,2026-10-31,Bluetooth Speaker,Electronics,Chennai,7,2177,15239,10318,4921,Corporate,Credit Card
+ORD-1387,2025-12-29,Storage Box,Home & Kitchen,Chennai,7,739,5173,2646,2527,Consumer,UPI
+ORD-1388,2026-08-14,Backpack,Clothing,Indore,8,1241,9928,5528,4400,Small Business,UPI
+ORD-1389,2026-01-05,Cookware Set,Home & Kitchen,Bengaluru,8,2347,18776,13720,5056,Small Business,Credit Card
+ORD-1390,2025-08-08,Cookware Set,Home & Kitchen,Indore,2,2764,5528,3554,1974,Consumer,Cash
+ORD-1391,2026-01-30,USB Drive,Electronics,Mumbai,3,562,1686,876,810,Consumer,UPI
+ORD-1392,2025-08-04,Mixer Grinder,Home & Kitchen,Chennai,6,3285,19710,12624,7086,Consumer,Cash
+ORD-1393,2026-07-05,Cookware Set,Home & Kitchen,Delhi,7,2458,17206,11305,5901,Consumer,UPI
+ORD-1394,2025-10-17,Jacket,Clothing,Jaipur,7,2570,17990,12257,5733,Small Business,Debit Card
+ORD-1395,2026-03-14,Jacket,Clothing,Indore,5,2922,14610,8805,5805,Consumer,UPI
+ORD-1396,2026-08-06,Desk Organizer,Stationery,Kolkata,4,524,2096,1096,1000,Consumer,Cash
+ORD-1397,2026-04-14,Notebook Pack,Stationery,Hyderabad,1,266,266,107,159,Consumer,UPI
+ORD-1398,2025-06-07,Headphones,Electronics,Pune,1,1661,1661,1104,557,Consumer,Debit Card
+ORD-1399,2026-01-20,Sneakers,Clothing,Chennai,5,2654,13270,7115,6155,Consumer,Debit Card
+ORD-1400,2026-08-31,Desk Lamp,Stationery,Pune,7,1130,7910,4641,3269,Corporate,Cash
+ORD-1401,2026-03-10,Notebook Pack,Stationery,Indore,4,228,912,448,464,Consumer,UPI
+ORD-1402,2025-05-24,Sneakers,Clothing,Chennai,2,2248,4496,2688,1808,Corporate,UPI
+ORD-1403,2025-07-01,Headphones,Electronics,Delhi,5,1732,8660,5485,3175,Small Business,UPI
+ORD-1404,2026-10-26,Sneakers,Clothing,Jaipur,1,2665,2665,1562,1103,Consumer,UPI
+ORD-1405,2026-01-26,Desk Organizer,Stationery,Delhi,6,474,2844,1548,1296,Small Business,Debit Card
+ORD-1406,2026-03-13,Backpack,Clothing,Bhopal,6,1247,7482,4230,3252,Corporate,Credit Card
+ORD-1407,2026-09-25,Storage Box,Home & Kitchen,Mumbai,2,662,1324,770,554,Consumer,Cash
+ORD-1408,2025-10-21,Storage Box,Home & Kitchen,Pune,4,696,2784,1596,1188,Corporate,Net Banking
+ORD-1409,2026-12-01,Backpack,Clothing,Delhi,4,1384,5536,2860,2676,Consumer,UPI
+ORD-1410,2026-04-11,Headphones,Electronics,Bengaluru,4,1669,6676,4260,2416,Small Business,UPI
+ORD-1411,2026-10-21,Backpack,Clothing,Indore,4,1176,4704,2764,1940,Consumer,UPI
+ORD-1412,2025-05-20,Mixer Grinder,Home & Kitchen,Bhopal,5,2881,14405,10640,3765,Consumer,UPI
+ORD-1413,2025-10-12,Mixer Grinder,Home & Kitchen,Indore,2,2897,5794,4818,976,Consumer,UPI
+ORD-1414,2026-06-08,Desk Organizer,Stationery,Bhopal,5,517,2585,1400,1185,Small Business,UPI
+ORD-1415,2025-08-08,Jacket,Clothing,Indore,4,2757,11028,7056,3972,Small Business,Credit Card
+ORD-1416,2025-10-08,Jeans,Clothing,Bengaluru,8,1460,11680,7264,4416,Corporate,UPI
+ORD-1417,2026-08-11,Water Bottle,Home & Kitchen,Mumbai,6,450,2700,1302,1398,Small Business,UPI
+ORD-1418,2025-03-28,Sneakers,Clothing,Hyderabad,8,2164,17312,10968,6344,Consumer,Debit Card
+ORD-1419,2026-01-03,Jacket,Clothing,Bengaluru,5,2745,13725,8510,5215,Consumer,Debit Card
+ORD-1420,2026-05-24,Desk Lamp,Stationery,Bhopal,6,1104,6624,3786,2838,Consumer,UPI
+ORD-1421,2026-04-20,Desk Lamp,Stationery,Mumbai,2,1187,2374,1232,1142,Consumer,UPI
+ORD-1422,2025-03-08,T-Shirt,Clothing,Jaipur,8,656,5248,2264,2984,Consumer,Net Banking
+ORD-1423,2025-08-21,Water Bottle,Home & Kitchen,Mumbai,3,421,1263,636,627,Small Business,Cash
+ORD-1424,2026-10-24,Desk Lamp,Stationery,Bengaluru,1,1133,1133,625,508,Consumer,UPI
+ORD-1425,2025-07-01,Backpack,Clothing,Indore,2,1304,2608,1474,1134,Small Business,Credit Card
+ORD-1426,2026-03-13,Notebook Pack,Stationery,Chennai,6,264,1584,684,900,Corporate,UPI
+ORD-1427,2025-12-22,USB Drive,Electronics,Bhopal,5,503,2515,1440,1075,Consumer,UPI
+ORD-1428,2026-10-15,Sneakers,Clothing,Bengaluru,7,2594,18158,9842,8316,Corporate,Credit Card
+ORD-1429,2026-03-19,T-Shirt,Clothing,Chennai,2,669,1338,562,776,Corporate,UPI
+ORD-1430,2026-01-17,T-Shirt,Clothing,Indore,1,642,642,304,338,Consumer,Cash
+ORD-1431,2026-01-13,Keyboard,Electronics,Mumbai,8,1281,10248,5944,4304,Corporate,Net Banking
+ORD-1432,2025-09-08,Headphones,Electronics,Jaipur,3,1713,5139,3186,1953,Consumer,Debit Card
+ORD-1433,2025-01-04,Cookware Set,Home & Kitchen,Hyderabad,2,2493,4986,3596,1390,Consumer,Cash
+ORD-1434,2025-04-03,Keyboard,Electronics,Jaipur,3,1141,3423,2328,1095,Corporate,UPI
+ORD-1435,2026-04-26,Headphones,Electronics,Jaipur,6,1770,10620,6918,3702,Consumer,Debit Card
+ORD-1436,2026-07-18,Notebook Pack,Stationery,Mumbai,4,260,1040,468,572,Small Business,UPI
+ORD-1437,2025-11-26,T-Shirt,Clothing,Hyderabad,7,621,4347,2100,2247,Consumer,UPI
+ORD-1438,2025-04-28,Keyboard,Electronics,Chennai,5,1197,5985,3455,2530,Consumer,Credit Card
+ORD-1439,2025-08-15,Storage Box,Home & Kitchen,Bhopal,2,743,1486,754,732,Small Business,Cash
+ORD-1440,2025-01-06,T-Shirt,Clothing,Hyderabad,7,660,4620,2044,2576,Corporate,UPI
+ORD-1441,2026-08-08,Keyboard,Electronics,Jaipur,1,1254,1254,752,502,Consumer,UPI
+ORD-1442,2025-05-02,Storage Box,Home & Kitchen,Kolkata,5,772,3860,2015,1845,Small Business,Net Banking
+ORD-1443,2026-03-18,Electric Kettle,Home & Kitchen,Mumbai,1,1378,1378,884,494,Consumer,Net Banking
+ORD-1444,2025-02-12,Wireless Mouse,Electronics,Hyderabad,8,694,5552,3192,2360,Consumer,Debit Card
+ORD-1445,2025-09-26,Wireless Mouse,Electronics,Jaipur,8,628,5024,3000,2024,Corporate,Credit Card
+ORD-1446,2026-12-14,T-Shirt,Clothing,Mumbai,2,629,1258,578,680,Consumer,UPI
+ORD-1447,2025-07-16,Storage Box,Home & Kitchen,Bengaluru,4,659,2636,1444,1192,Consumer,Debit Card
+ORD-1448,2026-05-10,Notebook Pack,Stationery,Bhopal,4,275,1100,412,688,Corporate,Cash
+ORD-1449,2025-01-12,Desk Organizer,Stationery,Pune,1,535,535,255,280,Consumer,Net Banking
+ORD-1450,2025-02-18,Keyboard,Electronics,Jaipur,7,1249,8743,5229,3514,Small Business,UPI
+ORD-1451,2025-10-10,Wireless Mouse,Electronics,Indore,5,636,3180,1835,1345,Consumer,UPI
+ORD-1452,2025-03-27,USB Drive,Electronics,Kolkata,8,533,4264,2584,1680,Consumer,Debit Card
+ORD-1453,2026-01-22,T-Shirt,Clothing,Bhopal,6,553,3318,1710,1608,Corporate,Net Banking
+ORD-1454,2025-09-01,T-Shirt,Clothing,Bhopal,6,670,4020,1854,2166,Small Business,Credit Card
+ORD-1455,2026-08-06,Wireless Mouse,Electronics,Delhi,5,719,3595,1875,1720,Consumer,UPI
+ORD-1456,2026-02-15,Bluetooth Speaker,Electronics,Mumbai,6,2616,15696,8484,7212,Consumer,UPI
+ORD-1457,2025-07-03,Jacket,Clothing,Bengaluru,6,2919,17514,9720,7794,Consumer,UPI
+ORD-1458,2026-06-14,Desk Organizer,Stationery,Hyderabad,7,552,3864,1939,1925,Small Business,Credit Card
+ORD-1459,2026-03-24,Keyboard,Electronics,Pune,1,1109,1109,673,436,Corporate,Cash
+ORD-1460,2026-03-13,Sneakers,Clothing,Bhopal,2,2555,5110,2832,2278,Consumer,UPI
+ORD-1461,2025-05-15,Headphones,Electronics,Indore,7,1921,13447,7798,5649,Small Business,Debit Card
+ORD-1462,2025-06-19,Keyboard,Electronics,Indore,6,1208,7248,4278,2970,Consumer,UPI
+ORD-1463,2025-06-23,Wireless Mouse,Electronics,Pune,2,721,1442,754,688,Consumer,Cash
+ORD-1464,2026-09-22,Sneakers,Clothing,Bengaluru,8,2318,18544,10888,7656,Consumer,Cash
+ORD-1465,2025-10-23,Pen Set,Stationery,Mumbai,4,200,800,284,516,Consumer,UPI
+ORD-1466,2025-05-20,Notebook Pack,Stationery,Bhopal,1,242,242,111,131,Consumer,Debit Card
+ORD-1467,2025-12-23,Wireless Mouse,Electronics,Indore,4,633,2532,1492,1040,Corporate,Net Banking
+ORD-1468,2026-05-08,Bluetooth Speaker,Electronics,Jaipur,8,2474,19792,12272,7520,Corporate,Cash
+ORD-1469,2026-03-30,Cookware Set,Home & Kitchen,Hyderabad,5,2525,12625,7965,4660,Consumer,UPI
+ORD-1470,2025-04-08,Wireless Mouse,Electronics,Delhi,2,676,1352,796,556,Consumer,Credit Card
+ORD-1471,2025-06-19,Storage Box,Home & Kitchen,Delhi,6,719,4314,2274,2040,Small Business,Cash
+ORD-1472,2025-12-06,Electric Kettle,Home & Kitchen,Pune,4,1359,5436,3856,1580,Consumer,Net Banking
+ORD-1473,2025-12-03,Jeans,Clothing,Bengaluru,1,1462,1462,785,677,Consumer,Net Banking
+ORD-1474,2025-12-13,Desk Organizer,Stationery,Bhopal,5,518,2590,1255,1335,Corporate,UPI
+ORD-1475,2026-07-24,USB Drive,Electronics,Jaipur,3,497,1491,891,600,Small Business,Debit Card
+ORD-1476,2026-02-18,Desk Lamp,Stationery,Mumbai,4,1195,4780,2604,2176,Small Business,UPI
+ORD-1477,2025-08-27,Wireless Mouse,Electronics,Bengaluru,2,637,1274,762,512,Small Business,UPI
+ORD-1478,2025-05-18,Water Bottle,Home & Kitchen,Indore,3,486,1458,651,807,Consumer,Debit Card
+ORD-1479,2026-09-28,T-Shirt,Clothing,Bhopal,5,642,3210,1475,1735,Consumer,UPI
+ORD-1480,2026-10-30,Mixer Grinder,Home & Kitchen,Delhi,4,3131,12524,9088,3436,Corporate,Debit Card
+ORD-1481,2025-03-31,Water Bottle,Home & Kitchen,Pune,3,463,1389,702,687,Consumer,Debit Card
+ORD-1482,2026-01-12,Jeans,Clothing,Bhopal,2,1595,3190,1806,1384,Small Business,UPI
+ORD-1483,2026-01-11,Storage Box,Home & Kitchen,Delhi,4,632,2528,1620,908,Small Business,UPI
+ORD-1484,2026-02-06,Desk Organizer,Stationery,Hyderabad,8,511,4088,1984,2104,Consumer,Net Banking
+ORD-1485,2025-06-21,Water Bottle,Home & Kitchen,Kolkata,3,419,1257,711,546,Consumer,Debit Card
+ORD-1486,2025-12-08,Desk Lamp,Stationery,Hyderabad,1,1017,1017,670,347,Consumer,Cash
+ORD-1487,2025-10-22,Cookware Set,Home & Kitchen,Bengaluru,8,2842,22736,14280,8456,Consumer,Credit Card
+ORD-1488,2026-01-20,USB Drive,Electronics,Bhopal,6,511,3066,1806,1260,Consumer,UPI
+ORD-1489,2025-07-22,T-Shirt,Clothing,Chennai,7,548,3836,2219,1617,Consumer,Debit Card
+ORD-1490,2026-09-15,Mixer Grinder,Home & Kitchen,Chennai,2,3252,6504,4202,2302,Small Business,Cash
+ORD-1491,2026-06-18,T-Shirt,Clothing,Bhopal,5,670,3350,1440,1910,Corporate,UPI
+ORD-1492,2026-06-28,Cookware Set,Home & Kitchen,Indore,1,2681,2681,1636,1045,Consumer,Credit Card
+ORD-1493,2025-07-07,Notebook Pack,Stationery,Pune,3,262,786,345,441,Small Business,Debit Card
+ORD-1494,2026-03-29,Sneakers,Clothing,Jaipur,1,2179,2179,1564,615,Small Business,Net Banking
+ORD-1495,2025-09-06,Wireless Mouse,Electronics,Bhopal,7,650,4550,2856,1694,Consumer,Cash
+ORD-1496,2026-07-21,T-Shirt,Clothing,Kolkata,5,580,2900,1455,1445,Consumer,Credit Card
+ORD-1497,2026-07-30,Jacket,Clothing,Chennai,4,2860,11440,6528,4912,Small Business,Net Banking
+ORD-1498,2026-10-08,Jeans,Clothing,Bengaluru,4,1688,6752,3584,3168,Corporate,Debit Card
+ORD-1499,2025-07-29,Jeans,Clothing,Bengaluru,6,1513,9078,5100,3978,Consumer,Cash
+ORD-1500,2026-06-19,Jeans,Clothing,Jaipur,2,1727,3454,1760,1694,Consumer,Cash
+ORD-1501,2026-11-23,Electric Kettle,Home & Kitchen,Jaipur,5,1350,6750,4605,2145,Corporate,Credit Card
+ORD-1502,2026-03-07,Office Chair,Stationery,Jaipur,6,4998,29988,23832,6156,Small Business,Net Banking
+ORD-1503,2025-02-20,Desk Lamp,Stationery,Bengaluru,7,1137,7959,4312,3647,Corporate,Credit Card
+ORD-1504,2026-12-09,Desk Lamp,Stationery,Delhi,1,1082,1082,651,431,Consumer,UPI
+ORD-1505,2025-01-19,Desk Lamp,Stationery,Delhi,4,1002,4008,2400,1608,Consumer,Debit Card
+ORD-1506,2025-06-14,Sneakers,Clothing,Pune,2,2473,4946,2740,2206,Small Business,Credit Card
+ORD-1507,2025-10-29,Desk Organizer,Stationery,Delhi,2,486,972,518,454,Small Business,UPI
+ORD-1508,2025-04-16,Desk Organizer,Stationery,Bengaluru,7,511,3577,1778,1799,Consumer,Cash
+ORD-1509,2026-01-08,Cookware Set,Home & Kitchen,Jaipur,8,2696,21568,13632,7936,Consumer,Net Banking
+ORD-1510,2025-01-12,Keyboard,Electronics,Delhi,8,1294,10352,6096,4256,Small Business,UPI
+ORD-1511,2025-07-21,Backpack,Clothing,Pune,2,1258,2516,1428,1088,Consumer,Cash
+ORD-1512,2026-03-23,USB Drive,Electronics,Jaipur,6,504,3024,1878,1146,Consumer,Debit Card
+ORD-1513,2026-06-17,Desk Lamp,Stationery,Jaipur,7,1084,7588,4536,3052,Consumer,Cash
+ORD-1514,2025-12-06,Mixer Grinder,Home & Kitchen,Kolkata,7,2941,20587,14602,5985,Small Business,Cash
+ORD-1515,2025-01-04,Pen Set,Stationery,Bengaluru,4,173,692,264,428,Consumer,Net Banking
+ORD-1516,2025-06-29,Headphones,Electronics,Mumbai,2,1718,3436,2056,1380,Corporate,UPI
+ORD-1517,2025-11-11,T-Shirt,Clothing,Pune,8,620,4960,2472,2488,Consumer,UPI
+ORD-1518,2025-04-16,Desk Organizer,Stationery,Chennai,5,481,2405,1290,1115,Corporate,Debit Card
+ORD-1519,2025-05-25,Pen Set,Stationery,Indore,6,187,1122,402,720,Small Business,Debit Card
+ORD-1520,2025-02-22,Cookware Set,Home & Kitchen,Mumbai,5,2375,11875,8940,2935,Small Business,Credit Card
+ORD-1521,2025-11-10,USB Drive,Electronics,Bhopal,1,594,594,284,310,Corporate,Credit Card
+ORD-1522,2026-11-05,Mixer Grinder,Home & Kitchen,Mumbai,2,3485,6970,4354,2616,Consumer,UPI
+ORD-1523,2026-04-27,Electric Kettle,Home & Kitchen,Chennai,1,1402,1402,888,514,Consumer,UPI
+ORD-1524,2025-06-28,Desk Organizer,Stationery,Delhi,8,525,4200,1992,2208,Consumer,UPI
+ORD-1525,2026-06-12,Water Bottle,Home & Kitchen,Mumbai,5,441,2205,1170,1035,Consumer,Cash
+ORD-1526,2026-09-19,Pen Set,Stationery,Bhopal,3,185,555,204,351,Corporate,UPI
+ORD-1527,2026-03-01,Storage Box,Home & Kitchen,Pune,4,658,2632,1420,1212,Small Business,Debit Card
+ORD-1528,2026-07-17,Storage Box,Home & Kitchen,Bengaluru,1,722,722,355,367,Corporate,Credit Card
+ORD-1529,2026-06-17,Headphones,Electronics,Chennai,1,1630,1630,1068,562,Consumer,Debit Card
+ORD-1530,2025-06-22,Jacket,Clothing,Hyderabad,1,2614,2614,1605,1009,Consumer,Debit Card
+ORD-1531,2026-09-27,Notebook Pack,Stationery,Chennai,7,280,1960,798,1162,Small Business,Debit Card
+ORD-1532,2026-02-09,Desk Lamp,Stationery,Bengaluru,8,1105,8840,5312,3528,Small Business,Credit Card
+ORD-1533,2026-02-07,Office Chair,Stationery,Jaipur,7,5780,40460,24857,15603,Corporate,Net Banking
+ORD-1534,2026-06-06,Desk Organizer,Stationery,Kolkata,5,514,2570,1230,1340,Consumer,Debit Card
+ORD-1535,2025-01-20,Sneakers,Clothing,Chennai,4,2272,9088,5512,3576,Consumer,UPI
+ORD-1536,2026-02-19,Jeans,Clothing,Mumbai,3,1748,5244,2472,2772,Consumer,Credit Card
+ORD-1537,2025-12-10,Water Bottle,Home & Kitchen,Mumbai,7,451,3157,1568,1589,Consumer,Net Banking
+ORD-1538,2025-08-12,Wireless Mouse,Electronics,Mumbai,8,632,5056,2912,2144,Consumer,Cash
+ORD-1539,2026-04-14,Mixer Grinder,Home & Kitchen,Kolkata,3,3346,10038,6891,3147,Small Business,Debit Card
+ORD-1540,2026-03-18,Desk Organizer,Stationery,Bhopal,7,504,3528,1883,1645,Corporate,Net Banking
+ORD-1541,2025-09-12,Headphones,Electronics,Bengaluru,7,1989,13923,7231,6692,Small Business,Net Banking
+ORD-1542,2026-05-06,Bluetooth Speaker,Electronics,Pune,3,2529,7587,4299,3288,Consumer,UPI
+ORD-1543,2026-04-06,T-Shirt,Clothing,Delhi,6,626,3756,1878,1878,Consumer,UPI
+ORD-1544,2025-02-05,Wireless Mouse,Electronics,Indore,3,610,1830,1080,750,Corporate,Debit Card
+ORD-1545,2026-09-20,Pen Set,Stationery,Bengaluru,7,184,1288,462,826,Consumer,Credit Card
+ORD-1546,2026-07-26,Electric Kettle,Home & Kitchen,Chennai,4,1442,5768,3708,2060,Corporate,Debit Card
+ORD-1547,2025-07-24,Cookware Set,Home & Kitchen,Mumbai,1,2754,2754,1712,1042,Consumer,Net Banking
+ORD-1548,2026-02-09,Sneakers,Clothing,Delhi,4,2488,9952,5720,4232,Consumer,Credit Card
+ORD-1549,2025-09-12,Backpack,Clothing,Hyderabad,1,1397,1397,695,702,Corporate,Debit Card
+ORD-1550,2026-04-01,T-Shirt,Clothing,Jaipur,8,607,4856,2488,2368,Consumer,UPI
+ORD-1551,2025-11-13,Cookware Set,Home & Kitchen,Hyderabad,3,2550,7650,5010,2640,Consumer,Cash
+ORD-1552,2026-08-02,Storage Box,Home & Kitchen,Bhopal,6,643,3858,2268,1590,Corporate,UPI
+ORD-1553,2025-04-29,Desk Organizer,Stationery,Hyderabad,3,512,1536,750,786,Consumer,Credit Card
+ORD-1554,2026-04-04,Wireless Mouse,Electronics,Delhi,1,602,602,421,181,Consumer,Net Banking
+ORD-1555,2025-11-30,Bluetooth Speaker,Electronics,Jaipur,4,2539,10156,6400,3756,Consumer,Net Banking
+ORD-1556,2025-10-28,Headphones,Electronics,Mumbai,8,1956,15648,9232,6416,Consumer,Debit Card
+ORD-1557,2026-06-15,Storage Box,Home & Kitchen,Pune,5,772,3860,1935,1925,Consumer,UPI
+ORD-1558,2025-06-17,Headphones,Electronics,Bengaluru,2,1941,3882,2230,1652,Consumer,Debit Card
+ORD-1559,2025-04-23,Desk Organizer,Stationery,Bengaluru,8,510,4080,2184,1896,Consumer,Cash
+ORD-1560,2026-10-20,Cookware Set,Home & Kitchen,Bengaluru,4,2514,10056,6820,3236,Corporate,Credit Card
+ORD-1561,2025-02-16,Bluetooth Speaker,Electronics,Mumbai,7,2343,16401,11214,5187,Corporate,Credit Card
+ORD-1562,2026-07-19,Notebook Pack,Stationery,Bengaluru,2,275,550,222,328,Consumer,UPI
+ORD-1563,2025-10-16,Water Bottle,Home & Kitchen,Delhi,3,439,1317,705,612,Consumer,UPI
+ORD-1564,2025-06-02,Bluetooth Speaker,Electronics,Chennai,2,2481,4962,2846,2116,Consumer,UPI
+ORD-1565,2026-03-28,Desk Lamp,Stationery,Kolkata,3,1093,3279,2094,1185,Corporate,UPI
+ORD-1566,2025-02-11,Jeans,Clothing,Pune,8,1773,14184,6368,7816,Consumer,UPI
+ORD-1567,2025-10-30,Backpack,Clothing,Delhi,3,1269,3807,2019,1788,Consumer,Credit Card
+ORD-1568,2026-05-27,USB Drive,Electronics,Indore,8,513,4104,2408,1696,Consumer,UPI
+ORD-1569,2025-09-23,USB Drive,Electronics,Bhopal,2,555,1110,614,496,Consumer,Debit Card
+ORD-1570,2025-04-06,Wireless Mouse,Electronics,Delhi,3,595,1785,1119,666,Small Business,Net Banking
+ORD-1571,2025-01-06,Desk Organizer,Stationery,Mumbai,4,459,1836,1012,824,Consumer,UPI
+ORD-1572,2025-07-11,Storage Box,Home & Kitchen,Pune,3,658,1974,1179,795,Small Business,UPI
+ORD-1573,2025-10-19,Cookware Set,Home & Kitchen,Indore,2,2623,5246,3210,2036,Corporate,UPI
+ORD-1574,2025-06-30,Wireless Mouse,Electronics,Bengaluru,8,591,4728,3152,1576,Consumer,Credit Card
+ORD-1575,2025-10-25,Keyboard,Electronics,Pune,6,1139,6834,4110,2724,Small Business,Cash
+ORD-1576,2026-04-08,Desk Organizer,Stationery,Kolkata,6,523,3138,1554,1584,Consumer,Credit Card
+ORD-1577,2026-04-14,Jeans,Clothing,Pune,5,1484,7420,4175,3245,Small Business,Credit Card
+ORD-1578,2026-04-26,Desk Lamp,Stationery,Kolkata,4,1172,4688,2448,2240,Consumer,UPI
+ORD-1579,2025-11-11,Keyboard,Electronics,Kolkata,3,1177,3531,2235,1296,Corporate,Credit Card
+ORD-1580,2025-08-10,Storage Box,Home & Kitchen,Kolkata,7,761,5327,2569,2758,Consumer,Cash
+ORD-1581,2025-05-29,Office Chair,Stationery,Indore,6,4865,29190,22506,6684,Corporate,UPI
+ORD-1582,2025-10-15,Backpack,Clothing,Hyderabad,8,1222,9776,5664,4112,Consumer,UPI
+ORD-1583,2025-02-11,Bluetooth Speaker,Electronics,Indore,4,2503,10012,6072,3940,Consumer,Credit Card
+ORD-1584,2026-09-21,Keyboard,Electronics,Kolkata,6,1162,6972,4350,2622,Consumer,Debit Card
+ORD-1585,2026-02-15,USB Drive,Electronics,Chennai,2,507,1014,626,388,Consumer,UPI
+ORD-1586,2026-01-02,Mixer Grinder,Home & Kitchen,Kolkata,5,3318,16590,11585,5005,Consumer,Debit Card
+ORD-1587,2026-11-18,Jacket,Clothing,Jaipur,3,3079,9237,4629,4608,Corporate,Net Banking
+ORD-1588,2026-03-12,Mixer Grinder,Home & Kitchen,Bengaluru,3,3463,10389,7041,3348,Corporate,UPI
+ORD-1589,2026-05-16,Jeans,Clothing,Kolkata,7,1552,10864,5936,4928,Corporate,Cash
+ORD-1590,2026-07-30,Cookware Set,Home & Kitchen,Delhi,8,2427,19416,13640,5776,Corporate,Net Banking
+ORD-1591,2025-04-13,Sneakers,Clothing,Bengaluru,6,2386,14316,8712,5604,Consumer,Credit Card
+ORD-1592,2025-01-01,Office Chair,Stationery,Bengaluru,6,5590,33540,21810,11730,Consumer,Credit Card
+ORD-1593,2026-07-16,Cookware Set,Home & Kitchen,Delhi,3,2358,7074,5256,1818,Consumer,UPI
+ORD-1594,2025-02-08,Mixer Grinder,Home & Kitchen,Bhopal,4,3214,12856,9116,3740,Small Business,UPI
+ORD-1595,2026-01-11,Mixer Grinder,Home & Kitchen,Chennai,2,3249,6498,4342,2156,Consumer,Debit Card
+ORD-1596,2026-04-02,USB Drive,Electronics,Delhi,1,544,544,302,242,Small Business,Debit Card
+ORD-1597,2025-09-04,Pen Set,Stationery,Hyderabad,3,193,579,213,366,Small Business,Debit Card
+ORD-1598,2025-09-05,Notebook Pack,Stationery,Delhi,6,232,1392,684,708,Small Business,Cash
+ORD-1599,2025-06-18,Bluetooth Speaker,Electronics,Bhopal,2,2197,4394,2996,1398,Corporate,Debit Card
+ORD-1600,2025-03-11,Desk Lamp,Stationery,Chennai,3,1116,3348,1830,1518,Consumer,UPI
+ORD-1601,2025-01-21,Wireless Mouse,Electronics,Jaipur,7,600,4200,2779,1421,Corporate,UPI
+ORD-1602,2025-06-20,Headphones,Electronics,Pune,4,1700,6800,4456,2344,Consumer,UPI
+ORD-1603,2025-05-17,T-Shirt,Clothing,Kolkata,2,630,1260,558,702,Corporate,UPI
+ORD-1604,2026-02-09,USB Drive,Electronics,Chennai,3,513,1539,858,681,Corporate,UPI
+ORD-1605,2025-12-01,Jacket,Clothing,Jaipur,3,3121,9363,4581,4782,Corporate,UPI
+ORD-1606,2026-03-24,Headphones,Electronics,Hyderabad,4,1964,7856,4344,3512,Corporate,Cash
+ORD-1607,2025-11-23,Cookware Set,Home & Kitchen,Chennai,5,2751,13755,8180,5575,Consumer,UPI
+ORD-1608,2025-11-24,Pen Set,Stationery,Bengaluru,3,168,504,198,306,Small Business,UPI
+ORD-1609,2026-02-18,Headphones,Electronics,Kolkata,4,1999,7996,4168,3828,Small Business,UPI
+ORD-1610,2025-12-22,Desk Lamp,Stationery,Chennai,6,1114,6684,3852,2832,Corporate,Cash
+ORD-1611,2025-03-08,Desk Organizer,Stationery,Mumbai,4,539,2156,1100,1056,Consumer,Credit Card
+ORD-1612,2026-11-29,Desk Lamp,Stationery,Pune,3,1159,3477,1797,1680,Corporate,UPI
+ORD-1613,2026-02-18,Desk Lamp,Stationery,Kolkata,2,1210,2420,1242,1178,Corporate,UPI
+ORD-1614,2025-10-21,Wireless Mouse,Electronics,Delhi,1,669,669,409,260,Consumer,Debit Card
+ORD-1615,2025-05-14,Mixer Grinder,Home & Kitchen,Kolkata,6,3212,19272,13962,5310,Consumer,UPI
+ORD-1616,2025-01-11,Keyboard,Electronics,Hyderabad,5,1171,5855,3855,2000,Consumer,Cash
+ORD-1617,2025-11-13,USB Drive,Electronics,Kolkata,7,495,3465,2142,1323,Corporate,Cash
+ORD-1618,2026-05-01,Cookware Set,Home & Kitchen,Bhopal,7,2655,18585,12124,6461,Consumer,Debit Card
+ORD-1619,2026-11-04,Wireless Mouse,Electronics,Indore,6,705,4230,2496,1734,Small Business,UPI
+ORD-1620,2026-11-13,Water Bottle,Home & Kitchen,Bhopal,7,412,2884,1484,1400,Consumer,Cash
+ORD-1621,2026-01-19,Wireless Mouse,Electronics,Jaipur,1,666,666,373,293,Small Business,Cash
+ORD-1622,2026-12-15,Office Chair,Stationery,Bhopal,5,5632,28160,17560,10600,Corporate,UPI
+ORD-1623,2026-05-15,Pen Set,Stationery,Delhi,6,200,1200,408,792,Corporate,UPI
+ORD-1624,2026-03-03,Electric Kettle,Home & Kitchen,Indore,6,1673,10038,5610,4428,Consumer,Debit Card
+ORD-1625,2025-10-17,USB Drive,Electronics,Bengaluru,4,529,2116,1128,988,Consumer,Debit Card
+ORD-1626,2025-06-11,Headphones,Electronics,Bhopal,6,1697,10182,6888,3294,Consumer,UPI
+ORD-1627,2025-12-25,Keyboard,Electronics,Pune,4,1302,5208,3072,2136,Consumer,Debit Card
+ORD-1628,2025-06-26,Jacket,Clothing,Hyderabad,2,2988,5976,3310,2666,Consumer,Credit Card
+ORD-1629,2026-05-01,Headphones,Electronics,Jaipur,7,1682,11774,7896,3878,Corporate,UPI
+ORD-1630,2025-12-06,USB Drive,Electronics,Pune,4,567,2268,1280,988,Small Business,UPI
+ORD-1631,2026-03-25,Storage Box,Home & Kitchen,Mumbai,1,744,744,359,385,Corporate,Credit Card
+ORD-1632,2026-04-05,Keyboard,Electronics,Indore,1,1215,1215,698,517,Corporate,UPI
+ORD-1633,2025-04-12,Jeans,Clothing,Mumbai,4,1506,6024,3204,2820,Consumer,UPI
+ORD-1634,2025-01-05,Desk Lamp,Stationery,Bengaluru,7,1080,7560,4606,2954,Small Business,UPI
+ORD-1635,2025-04-20,Keyboard,Electronics,Chennai,3,1091,3273,2097,1176,Small Business,UPI
+ORD-1636,2026-06-08,Storage Box,Home & Kitchen,Bhopal,4,705,2820,1532,1288,Small Business,Net Banking
+ORD-1637,2026-05-01,Backpack,Clothing,Indore,6,1321,7926,4206,3720,Corporate,UPI
+ORD-1638,2025-05-31,Office Chair,Stationery,Kolkata,4,5154,20616,14392,6224,Consumer,UPI
+ORD-1639,2025-03-08,Keyboard,Electronics,Kolkata,6,1342,8052,4140,3912,Consumer,Debit Card
+ORD-1640,2026-10-04,Bluetooth Speaker,Electronics,Mumbai,4,2506,10024,6036,3988,Small Business,Net Banking
+ORD-1641,2025-10-12,Electric Kettle,Home & Kitchen,Chennai,6,1611,9666,5178,4488,Consumer,Cash
+ORD-1642,2026-09-12,USB Drive,Electronics,Chennai,3,560,1680,903,777,Small Business,UPI
+ORD-1643,2025-06-06,Wireless Mouse,Electronics,Chennai,3,653,1959,1170,789,Corporate,UPI
+ORD-1644,2025-11-24,Storage Box,Home & Kitchen,Pune,5,701,3505,1790,1715,Consumer,UPI
+ORD-1645,2026-09-06,T-Shirt,Clothing,Chennai,3,618,1854,903,951,Consumer,UPI
+ORD-1646,2026-12-01,Storage Box,Home & Kitchen,Mumbai,4,676,2704,1584,1120,Consumer,Credit Card
+ORD-1647,2025-02-03,Backpack,Clothing,Jaipur,7,1380,9660,5089,4571,Corporate,UPI
+ORD-1648,2026-09-05,Sneakers,Clothing,Delhi,7,2327,16289,10402,5887,Consumer,UPI
+ORD-1649,2026-10-20,Jacket,Clothing,Bhopal,7,2607,18249,11305,6944,Consumer,Net Banking
+ORD-1650,2025-05-28,Water Bottle,Home & Kitchen,Mumbai,3,432,1296,744,552,Corporate,UPI
+ORD-1651,2025-09-04,Headphones,Electronics,Mumbai,6,1621,9726,6660,3066,Corporate,Cash
+ORD-1652,2026-12-14,Jeans,Clothing,Mumbai,1,1688,1688,917,771,Consumer,Cash
+ORD-1653,2026-03-29,Headphones,Electronics,Bengaluru,6,1919,11514,6000,5514,Corporate,UPI
+ORD-1654,2026-08-25,Desk Lamp,Stationery,Indore,2,1078,2156,1372,784,Small Business,UPI
+ORD-1655,2026-11-07,Cookware Set,Home & Kitchen,Chennai,1,2728,2728,1779,949,Small Business,Debit Card
+ORD-1656,2025-05-12,T-Shirt,Clothing,Chennai,5,660,3300,1535,1765,Consumer,Credit Card
+ORD-1657,2026-09-13,T-Shirt,Clothing,Delhi,2,568,1136,646,490,Consumer,UPI
+ORD-1658,2025-09-20,Cookware Set,Home & Kitchen,Hyderabad,5,2868,14340,9160,5180,Corporate,UPI
+ORD-1659,2025-04-20,Desk Lamp,Stationery,Chennai,2,1016,2032,1398,634,Consumer,Debit Card
+ORD-1660,2025-12-06,Electric Kettle,Home & Kitchen,Bengaluru,3,1445,4335,2544,1791,Consumer,Credit Card
+ORD-1661,2025-12-28,USB Drive,Electronics,Indore,8,572,4576,2552,2024,Corporate,Cash
+ORD-1662,2025-04-19,Cookware Set,Home & Kitchen,Delhi,2,2492,4984,3276,1708,Consumer,UPI
+ORD-1663,2025-05-03,Backpack,Clothing,Indore,1,1267,1267,742,525,Consumer,UPI
+ORD-1664,2026-02-12,Wireless Mouse,Electronics,Kolkata,4,591,2364,1504,860,Small Business,UPI
+ORD-1665,2025-11-19,Electric Kettle,Home & Kitchen,Indore,4,1629,6516,3776,2740,Consumer,Credit Card
+ORD-1666,2025-11-18,Desk Organizer,Stationery,Indore,8,462,3696,2104,1592,Corporate,Net Banking
+ORD-1667,2026-04-04,Water Bottle,Home & Kitchen,Chennai,1,462,462,227,235,Consumer,Cash
+ORD-1668,2026-09-04,USB Drive,Electronics,Mumbai,2,532,1064,556,508,Corporate,UPI
+ORD-1669,2026-05-27,Headphones,Electronics,Kolkata,2,1651,3302,2290,1012,Consumer,Cash
+ORD-1670,2025-07-20,Sneakers,Clothing,Delhi,8,2344,18752,11200,7552,Small Business,Debit Card
+ORD-1671,2025-11-03,Storage Box,Home & Kitchen,Pune,2,742,1484,804,680,Corporate,Credit Card
+ORD-1672,2026-12-01,Mixer Grinder,Home & Kitchen,Delhi,5,3426,17130,12110,5020,Consumer,Credit Card
+ORD-1673,2025-11-10,Bluetooth Speaker,Electronics,Indore,3,2206,6618,4449,2169,Consumer,Cash
+ORD-1674,2025-02-15,Keyboard,Electronics,Indore,5,1318,6590,3640,2950,Consumer,Debit Card
+ORD-1675,2026-06-17,Mixer Grinder,Home & Kitchen,Mumbai,2,3195,6390,4532,1858,Corporate,UPI
+ORD-1676,2026-07-07,Storage Box,Home & Kitchen,Delhi,7,670,4690,2702,1988,Consumer,Net Banking
+ORD-1677,2026-06-24,Storage Box,Home & Kitchen,Hyderabad,2,770,1540,790,750,Consumer,UPI
+ORD-1678,2025-09-18,Jacket,Clothing,Mumbai,2,2659,5318,3448,1870,Consumer,UPI
+ORD-1679,2026-10-19,Cookware Set,Home & Kitchen,Indore,5,2837,14185,7970,6215,Consumer,Credit Card
+ORD-1680,2026-03-28,Electric Kettle,Home & Kitchen,Kolkata,8,1530,12240,7104,5136,Consumer,Net Banking
+ORD-1681,2025-04-26,Electric Kettle,Home & Kitchen,Delhi,5,1654,8270,4505,3765,Consumer,Debit Card
+ORD-1682,2025-07-05,Sneakers,Clothing,Pune,2,2535,5070,2966,2104,Consumer,Credit Card
+ORD-1683,2026-06-23,USB Drive,Electronics,Mumbai,1,547,547,280,267,Corporate,UPI
+ORD-1684,2026-11-10,Desk Lamp,Stationery,Chennai,8,1132,9056,5592,3464,Consumer,Debit Card
+ORD-1685,2026-06-23,Wireless Mouse,Electronics,Mumbai,6,655,3930,2160,1770,Small Business,UPI
+ORD-1686,2026-02-03,Bluetooth Speaker,Electronics,Jaipur,2,2413,4826,3164,1662,Consumer,UPI
+ORD-1687,2025-02-26,Keyboard,Electronics,Delhi,4,1295,5180,2984,2196,Corporate,Credit Card
+ORD-1688,2025-10-04,T-Shirt,Clothing,Kolkata,5,630,3150,1500,1650,Consumer,UPI
+ORD-1689,2025-09-13,USB Drive,Electronics,Jaipur,5,560,2800,1515,1285,Consumer,Debit Card
+ORD-1690,2026-11-27,Backpack,Clothing,Delhi,4,1285,5140,2732,2408,Corporate,Net Banking
+ORD-1691,2025-05-06,T-Shirt,Clothing,Pune,3,630,1890,936,954,Small Business,UPI
+ORD-1692,2025-11-10,Bluetooth Speaker,Electronics,Delhi,1,2242,2242,1591,651,Consumer,Credit Card
+ORD-1693,2025-11-02,Water Bottle,Home & Kitchen,Indore,3,419,1257,708,549,Corporate,UPI
+ORD-1694,2025-04-03,T-Shirt,Clothing,Kolkata,7,557,3899,1960,1939,Consumer,Debit Card
+ORD-1695,2025-07-22,Headphones,Electronics,Mumbai,3,1820,5460,3441,2019,Corporate,Debit Card
+ORD-1696,2026-10-18,Headphones,Electronics,Hyderabad,3,1714,5142,3210,1932,Consumer,UPI
+ORD-1697,2026-07-21,Jeans,Clothing,Mumbai,5,1623,8115,4285,3830,Corporate,Credit Card
+ORD-1698,2025-09-11,Cookware Set,Home & Kitchen,Pune,2,2681,5362,3456,1906,Small Business,Cash
+ORD-1699,2025-08-19,Wireless Mouse,Electronics,Mumbai,6,641,3846,2526,1320,Consumer,Credit Card
+ORD-1700,2026-12-06,USB Drive,Electronics,Bengaluru,6,553,3318,1722,1596,Small Business,Cash
+ORD-1701,2025-04-12,Storage Box,Home & Kitchen,Jaipur,3,658,1974,1209,765,Corporate,Cash
+ORD-1702,2025-06-06,Keyboard,Electronics,Delhi,6,1137,6822,4056,2766,Consumer,Net Banking
+ORD-1703,2026-02-23,Water Bottle,Home & Kitchen,Kolkata,7,479,3353,1652,1701,Consumer,Credit Card
+ORD-1704,2025-05-16,USB Drive,Electronics,Pune,3,601,1803,897,906,Consumer,Credit Card
+ORD-1705,2026-04-18,Jeans,Clothing,Jaipur,3,1707,5121,2604,2517,Consumer,Debit Card
+ORD-1706,2026-01-12,USB Drive,Electronics,Indore,3,583,1749,918,831,Small Business,UPI
+ORD-1707,2025-02-04,Sneakers,Clothing,Bengaluru,8,2441,19528,12160,7368,Corporate,Debit Card
+ORD-1708,2026-09-19,Jacket,Clothing,Kolkata,2,2977,5954,3162,2792,Consumer,UPI
+ORD-1709,2025-06-09,Desk Organizer,Stationery,Indore,2,490,980,538,442,Consumer,Credit Card
+ORD-1710,2025-01-15,Keyboard,Electronics,Pune,2,1082,2164,1410,754,Consumer,Debit Card
+ORD-1711,2026-10-18,Backpack,Clothing,Bengaluru,1,1261,1261,763,498,Consumer,Credit Card
+ORD-1712,2026-07-03,USB Drive,Electronics,Mumbai,7,606,4242,2240,2002,Consumer,UPI
+ORD-1713,2025-05-25,Water Bottle,Home & Kitchen,Kolkata,3,468,1404,657,747,Consumer,UPI
+ORD-1714,2025-08-16,Pen Set,Stationery,Mumbai,6,176,1056,426,630,Consumer,Credit Card
+ORD-1715,2025-07-06,Cookware Set,Home & Kitchen,Jaipur,5,2465,12325,8720,3605,Consumer,UPI
+ORD-1716,2026-08-05,Storage Box,Home & Kitchen,Delhi,7,730,5110,2744,2366,Consumer,Credit Card
+ORD-1717,2026-09-04,Bluetooth Speaker,Electronics,Bengaluru,6,2264,13584,8700,4884,Consumer,Debit Card
+ORD-1718,2025-12-01,Cookware Set,Home & Kitchen,Hyderabad,8,2820,22560,14424,8136,Corporate,Debit Card
+ORD-1719,2025-03-20,Cookware Set,Home & Kitchen,Bhopal,3,2679,8037,4713,3324,Small Business,UPI
+ORD-1720,2026-07-02,Mixer Grinder,Home & Kitchen,Indore,5,3020,15100,11960,3140,Small Business,Cash
+ORD-1721,2025-10-28,Keyboard,Electronics,Mumbai,2,1163,2326,1416,910,Small Business,UPI
+ORD-1722,2026-09-30,Desk Lamp,Stationery,Delhi,2,1227,2454,1242,1212,Corporate,UPI
+ORD-1723,2026-12-01,Desk Organizer,Stationery,Hyderabad,3,510,1530,786,744,Consumer,UPI
+ORD-1724,2025-07-22,Bluetooth Speaker,Electronics,Bengaluru,3,2237,6711,4803,1908,Corporate,Credit Card
+ORD-1725,2025-06-13,Keyboard,Electronics,Delhi,5,1158,5790,3510,2280,Consumer,Net Banking
+ORD-1726,2026-10-15,Keyboard,Electronics,Jaipur,4,1119,4476,2812,1664,Consumer,Debit Card
+ORD-1727,2026-01-05,Mixer Grinder,Home & Kitchen,Jaipur,1,3537,3537,2219,1318,Consumer,Net Banking
+ORD-1728,2025-11-18,Bluetooth Speaker,Electronics,Pune,4,2561,10244,5848,4396,Small Business,Debit Card
+ORD-1729,2025-06-15,Backpack,Clothing,Bengaluru,6,1407,8442,4572,3870,Consumer,UPI
+ORD-1730,2026-08-11,Sneakers,Clothing,Mumbai,7,2398,16786,9604,7182,Consumer,Cash
+ORD-1731,2025-03-01,Headphones,Electronics,Indore,5,1918,9590,5775,3815,Small Business,Debit Card
+ORD-1732,2026-02-04,Backpack,Clothing,Pune,1,1315,1315,734,581,Consumer,Debit Card
+ORD-1733,2026-07-12,Jacket,Clothing,Kolkata,1,2791,2791,1574,1217,Small Business,UPI
+ORD-1734,2026-11-26,USB Drive,Electronics,Bengaluru,2,553,1106,636,470,Consumer,UPI
+ORD-1735,2026-02-05,Keyboard,Electronics,Pune,7,1244,8708,5089,3619,Small Business,UPI
+ORD-1736,2026-07-04,Notebook Pack,Stationery,Mumbai,8,252,2016,936,1080,Corporate,UPI
+ORD-1737,2025-10-27,Storage Box,Home & Kitchen,Pune,2,640,1280,700,580,Corporate,Credit Card
+ORD-1738,2026-09-12,Electric Kettle,Home & Kitchen,Delhi,8,1660,13280,6768,6512,Corporate,Debit Card
+ORD-1739,2026-04-03,Mixer Grinder,Home & Kitchen,Jaipur,6,2967,17802,13134,4668,Corporate,Cash
+ORD-1740,2026-03-07,USB Drive,Electronics,Bhopal,2,501,1002,570,432,Consumer,Credit Card
+ORD-1741,2025-09-01,Jacket,Clothing,Bhopal,4,2522,10088,6784,3304,Small Business,UPI
+ORD-1742,2025-05-29,Cookware Set,Home & Kitchen,Hyderabad,8,2667,21336,13832,7504,Consumer,Debit Card
+ORD-1743,2026-06-19,Notebook Pack,Stationery,Jaipur,8,249,1992,856,1136,Consumer,UPI
+ORD-1744,2026-04-03,Bluetooth Speaker,Electronics,Bhopal,2,2402,4804,2842,1962,Consumer,Net Banking
+ORD-1745,2025-04-11,USB Drive,Electronics,Kolkata,1,550,550,288,262,Small Business,Credit Card
+ORD-1746,2025-02-20,Mixer Grinder,Home & Kitchen,Indore,4,2907,11628,8700,2928,Consumer,Debit Card
+ORD-1747,2026-10-30,Headphones,Electronics,Indore,1,1810,1810,1070,740,Consumer,UPI
+ORD-1748,2025-08-22,Bluetooth Speaker,Electronics,Delhi,7,2643,18501,10339,8162,Corporate,Debit Card
+ORD-1749,2025-07-15,Keyboard,Electronics,Indore,1,1196,1196,727,469,Consumer,UPI
+ORD-1750,2025-10-25,Bluetooth Speaker,Electronics,Mumbai,4,2505,10020,6008,4012,Consumer,Cash
+ORD-1751,2025-11-14,Storage Box,Home & Kitchen,Jaipur,1,670,670,398,272,Small Business,Debit Card
+ORD-1752,2025-08-24,Electric Kettle,Home & Kitchen,Bengaluru,4,1414,5656,3688,1968,Consumer,Cash
+ORD-1753,2025-04-02,Mixer Grinder,Home & Kitchen,Kolkata,1,3111,3111,2383,728,Consumer,Net Banking
+ORD-1754,2026-12-05,Desk Organizer,Stationery,Jaipur,7,545,3815,1785,2030,Corporate,Debit Card
+ORD-1755,2026-11-24,Headphones,Electronics,Kolkata,6,1999,11994,6276,5718,Consumer,UPI
+ORD-1756,2025-12-26,Wireless Mouse,Electronics,Hyderabad,7,664,4648,2646,2002,Consumer,Credit Card
+ORD-1757,2025-07-21,Pen Set,Stationery,Kolkata,6,192,1152,426,726,Consumer,UPI
+ORD-1758,2026-01-13,USB Drive,Electronics,Pune,5,569,2845,1555,1290,Consumer,Debit Card
+ORD-1759,2025-09-29,Desk Organizer,Stationery,Delhi,3,470,1410,753,657,Consumer,UPI
+ORD-1760,2025-02-26,Sneakers,Clothing,Kolkata,3,2369,7107,4029,3078,Consumer,UPI
+ORD-1761,2025-09-05,USB Drive,Electronics,Indore,6,600,3600,1668,1932,Consumer,Debit Card
+ORD-1762,2025-07-07,Office Chair,Stationery,Jaipur,4,5073,20292,15428,4864,Consumer,UPI
+ORD-1763,2025-07-12,Mixer Grinder,Home & Kitchen,Chennai,7,3369,23583,16170,7413,Consumer,UPI
+ORD-1764,2025-09-27,USB Drive,Electronics,Bhopal,7,565,3955,2030,1925,Corporate,Debit Card
+ORD-1765,2026-01-14,Sneakers,Clothing,Hyderabad,2,2642,5284,3018,2266,Corporate,Net Banking
+ORD-1766,2025-07-25,Office Chair,Stationery,Chennai,5,5157,25785,18095,7690,Corporate,UPI
+ORD-1767,2025-06-19,USB Drive,Electronics,Delhi,8,602,4816,2576,2240,Corporate,Cash
+ORD-1768,2026-02-27,Cookware Set,Home & Kitchen,Bengaluru,2,2910,5820,3144,2676,Corporate,Debit Card
+ORD-1769,2025-05-25,USB Drive,Electronics,Mumbai,6,521,3126,1896,1230,Corporate,Cash
+ORD-1770,2025-05-22,Keyboard,Electronics,Indore,2,1286,2572,1344,1228,Consumer,Net Banking
+ORD-1771,2025-03-27,Jacket,Clothing,Delhi,4,3123,12492,6560,5932,Consumer,UPI
+ORD-1772,2025-07-04,Mixer Grinder,Home & Kitchen,Mumbai,6,2909,17454,13890,3564,Consumer,UPI
+ORD-1773,2026-06-24,Jeans,Clothing,Mumbai,6,1565,9390,4824,4566,Small Business,UPI
+ORD-1774,2025-08-02,Sneakers,Clothing,Delhi,3,2260,6780,4509,2271,Consumer,Net Banking
+ORD-1775,2026-06-30,Wireless Mouse,Electronics,Jaipur,3,640,1920,1167,753,Consumer,Net Banking
+ORD-1776,2025-04-15,Backpack,Clothing,Hyderabad,8,1404,11232,6152,5080,Consumer,Credit Card
+ORD-1777,2025-12-28,Jeans,Clothing,Chennai,4,1698,6792,3176,3616,Consumer,Net Banking
+ORD-1778,2025-01-02,Wireless Mouse,Electronics,Jaipur,2,701,1402,820,582,Small Business,UPI
+ORD-1779,2025-02-15,Desk Organizer,Stationery,Bhopal,3,509,1527,774,753,Corporate,Debit Card
+ORD-1780,2025-01-14,Bluetooth Speaker,Electronics,Hyderabad,8,2440,19520,11384,8136,Consumer,UPI
+ORD-1781,2025-07-30,Sneakers,Clothing,Bhopal,1,2216,2216,1506,710,Small Business,Cash
+ORD-1782,2026-04-06,Bluetooth Speaker,Electronics,Bhopal,5,2211,11055,7660,3395,Small Business,UPI
+ORD-1783,2026-01-11,T-Shirt,Clothing,Bengaluru,2,568,1136,596,540,Small Business,UPI
+ORD-1784,2025-07-05,Keyboard,Electronics,Kolkata,3,1177,3531,2292,1239,Small Business,UPI
+ORD-1785,2026-09-25,Storage Box,Home & Kitchen,Mumbai,6,678,4068,2340,1728,Consumer,Cash
+ORD-1786,2026-01-30,Bluetooth Speaker,Electronics,Mumbai,8,2322,18576,11088,7488,Consumer,Credit Card
+ORD-1787,2025-01-23,Headphones,Electronics,Indore,6,1966,11796,6336,5460,Consumer,Cash
+ORD-1788,2026-06-07,Jacket,Clothing,Pune,1,2851,2851,1642,1209,Consumer,Net Banking
+ORD-1789,2026-03-29,Headphones,Electronics,Delhi,2,1678,3356,2184,1172,Consumer,Credit Card
+ORD-1790,2025-04-08,T-Shirt,Clothing,Indore,3,661,1983,873,1110,Small Business,Cash
+ORD-1791,2025-10-23,Cookware Set,Home & Kitchen,Chennai,7,2637,18459,11606,6853,Corporate,UPI
+ORD-1792,2026-04-19,Jacket,Clothing,Bengaluru,3,2521,7563,5316,2247,Corporate,Debit Card
+ORD-1793,2026-07-02,Jacket,Clothing,Hyderabad,3,3118,9354,5046,4308,Consumer,UPI
+ORD-1794,2025-07-23,Keyboard,Electronics,Chennai,3,1126,3378,2217,1161,Consumer,UPI
+ORD-1795,2026-03-25,Jeans,Clothing,Indore,2,1767,3534,1662,1872,Consumer,Net Banking
+ORD-1796,2026-02-11,USB Drive,Electronics,Chennai,6,514,3084,1710,1374,Consumer,UPI
+ORD-1797,2025-03-18,Mixer Grinder,Home & Kitchen,Kolkata,7,3109,21763,14812,6951,Corporate,Cash
+ORD-1798,2026-11-12,Jacket,Clothing,Jaipur,6,2757,16542,9624,6918,Corporate,Net Banking
+ORD-1799,2025-10-21,T-Shirt,Clothing,Delhi,3,605,1815,915,900,Corporate,Debit Card
+ORD-1800,2025-01-25,Bluetooth Speaker,Electronics,Delhi,5,2495,12475,8000,4475,Corporate,Credit Card
+ORD-1801,2026-01-16,Cookware Set,Home & Kitchen,Bengaluru,1,2853,2853,1812,1041,Corporate,UPI
+ORD-1802,2025-11-20,Jacket,Clothing,Jaipur,4,2957,11828,6120,5708,Consumer,Debit Card
+ORD-1803,2026-11-24,Backpack,Clothing,Hyderabad,2,1296,2592,1518,1074,Consumer,Credit Card
+ORD-1804,2026-09-20,Cookware Set,Home & Kitchen,Hyderabad,6,2692,16152,9402,6750,Corporate,Cash
+ORD-1805,2026-11-26,USB Drive,Electronics,Delhi,3,546,1638,855,783,Consumer,UPI
+ORD-1806,2025-05-10,Jacket,Clothing,Bengaluru,3,2958,8874,4593,4281,Consumer,Cash
+ORD-1807,2026-07-04,T-Shirt,Clothing,Bengaluru,4,622,2488,1148,1340,Consumer,Credit Card
+ORD-1808,2025-05-15,Bluetooth Speaker,Electronics,Pune,8,2395,19160,12176,6984,Consumer,UPI
+ORD-1809,2026-06-14,Office Chair,Stationery,Delhi,7,4832,33824,26922,6902,Consumer,Credit Card
+ORD-1810,2026-03-04,Wireless Mouse,Electronics,Chennai,2,685,1370,750,620,Corporate,Cash
+ORD-1811,2025-06-13,Jacket,Clothing,Bengaluru,7,2743,19201,11641,7560,Small Business,UPI
+ORD-1812,2026-01-10,Jeans,Clothing,Pune,7,1570,10990,6300,4690,Consumer,Debit Card
+ORD-1813,2026-11-19,Electric Kettle,Home & Kitchen,Jaipur,1,1373,1373,856,517,Small Business,Credit Card
+ORD-1814,2025-01-05,Keyboard,Electronics,Mumbai,5,1306,6530,3745,2785,Consumer,Net Banking
+ORD-1815,2026-08-19,Desk Organizer,Stationery,Bhopal,1,541,541,243,298,Corporate,Credit Card
+ORD-1816,2026-03-19,Electric Kettle,Home & Kitchen,Hyderabad,8,1627,13016,6688,6328,Corporate,Debit Card
+ORD-1817,2026-01-03,Desk Lamp,Stationery,Chennai,6,1015,6090,3714,2376,Small Business,UPI
+ORD-1818,2026-04-25,USB Drive,Electronics,Chennai,7,503,3521,1953,1568,Small Business,Cash
+ORD-1819,2025-04-19,Backpack,Clothing,Mumbai,3,1429,4287,2091,2196,Small Business,Debit Card
+ORD-1820,2026-11-19,Office Chair,Stationery,Hyderabad,2,5769,11538,7534,4004,Small Business,Credit Card
+ORD-1821,2025-09-16,T-Shirt,Clothing,Hyderabad,6,644,3864,1914,1950,Consumer,UPI
+ORD-1822,2026-06-26,Desk Organizer,Stationery,Pune,8,556,4448,1928,2520,Corporate,Cash
+ORD-1823,2025-11-05,Keyboard,Electronics,Mumbai,5,1118,5590,3595,1995,Consumer,UPI
+ORD-1824,2026-05-04,Pen Set,Stationery,Delhi,6,199,1194,420,774,Consumer,Debit Card
+ORD-1825,2026-08-25,Electric Kettle,Home & Kitchen,Mumbai,6,1614,9684,5724,3960,Consumer,UPI
+ORD-1826,2026-09-15,USB Drive,Electronics,Bhopal,6,561,3366,1866,1500,Small Business,Net Banking
+ORD-1827,2026-08-03,Water Bottle,Home & Kitchen,Chennai,7,429,3003,1673,1330,Small Business,Cash
+ORD-1828,2025-05-02,Storage Box,Home & Kitchen,Indore,7,736,5152,2506,2646,Corporate,Debit Card
+ORD-1829,2026-09-29,Storage Box,Home & Kitchen,Delhi,8,732,5856,2992,2864,Corporate,Cash
+ORD-1830,2026-07-06,Sneakers,Clothing,Chennai,5,2544,12720,7490,5230,Consumer,Cash
+ORD-1831,2025-12-17,Storage Box,Home & Kitchen,Bengaluru,1,735,735,393,342,Corporate,UPI
+ORD-1832,2025-08-05,Keyboard,Electronics,Chennai,3,1188,3564,2229,1335,Corporate,UPI
+ORD-1833,2025-09-03,Cookware Set,Home & Kitchen,Bengaluru,2,2733,5466,3264,2202,Corporate,Debit Card
+ORD-1834,2025-06-15,Bluetooth Speaker,Electronics,Bhopal,3,2505,7515,4536,2979,Small Business,Credit Card
+ORD-1835,2026-03-14,Water Bottle,Home & Kitchen,Mumbai,2,442,884,448,436,Corporate,Credit Card
+ORD-1836,2026-11-17,Office Chair,Stationery,Jaipur,8,4931,39448,27704,11744,Small Business,Cash
+ORD-1837,2026-08-25,Bluetooth Speaker,Electronics,Bengaluru,3,2183,6549,4731,1818,Consumer,Debit Card
+ORD-1838,2026-05-11,Headphones,Electronics,Jaipur,5,1632,8160,5525,2635,Corporate,UPI
+ORD-1839,2026-03-10,Desk Organizer,Stationery,Hyderabad,6,464,2784,1482,1302,Consumer,UPI
+ORD-1840,2025-11-10,Wireless Mouse,Electronics,Indore,2,653,1306,794,512,Corporate,UPI
+ORD-1841,2025-09-13,Mixer Grinder,Home & Kitchen,Delhi,2,3433,6866,4832,2034,Consumer,UPI
+ORD-1842,2026-08-29,USB Drive,Electronics,Bengaluru,7,505,3535,2254,1281,Consumer,Cash
+ORD-1843,2025-11-16,USB Drive,Electronics,Bengaluru,7,509,3563,2212,1351,Consumer,Cash
+ORD-1844,2025-07-11,USB Drive,Electronics,Chennai,2,592,1184,596,588,Corporate,Debit Card
+ORD-1845,2026-01-31,USB Drive,Electronics,Bengaluru,2,611,1222,562,660,Consumer,UPI
+ORD-1846,2025-06-23,Sneakers,Clothing,Mumbai,7,2570,17990,10752,7238,Consumer,UPI
+ORD-1847,2025-12-24,Backpack,Clothing,Chennai,3,1331,3993,2046,1947,Small Business,Cash
+ORD-1848,2026-03-03,Wireless Mouse,Electronics,Mumbai,8,620,4960,3024,1936,Consumer,Debit Card
+ORD-1849,2025-06-12,Headphones,Electronics,Hyderabad,4,1880,7520,4552,2968,Corporate,UPI
+ORD-1850,2026-01-20,Desk Lamp,Stationery,Hyderabad,1,1054,1054,604,450,Consumer,Debit Card
+ORD-1851,2026-01-12,Mixer Grinder,Home & Kitchen,Delhi,4,3202,12808,8344,4464,Corporate,Credit Card
+ORD-1852,2025-02-26,Headphones,Electronics,Indore,6,1742,10452,5976,4476,Consumer,UPI
+ORD-1853,2025-09-06,Jeans,Clothing,Hyderabad,2,1712,3424,1642,1782,Corporate,Credit Card
+ORD-1854,2026-05-01,USB Drive,Electronics,Mumbai,5,615,3075,1615,1460,Corporate,UPI
+ORD-1855,2025-06-29,Wireless Mouse,Electronics,Chennai,6,657,3942,2352,1590,Consumer,Debit Card
+ORD-1856,2026-11-12,Cookware Set,Home & Kitchen,Delhi,1,2556,2556,1822,734,Consumer,Debit Card
+ORD-1857,2026-07-01,Desk Organizer,Stationery,Bengaluru,8,513,4104,2040,2064,Small Business,Cash
+ORD-1858,2026-02-01,Desk Organizer,Stationery,Indore,4,463,1852,1052,800,Consumer,Credit Card
+ORD-1859,2025-10-04,Backpack,Clothing,Jaipur,7,1394,9758,5327,4431,Corporate,UPI
+ORD-1860,2025-11-15,Jacket,Clothing,Chennai,1,2556,2556,1559,997,Corporate,Net Banking
+ORD-1861,2025-04-02,Desk Organizer,Stationery,Chennai,8,465,3720,2208,1512,Small Business,UPI
+ORD-1862,2025-02-04,Headphones,Electronics,Delhi,8,1689,13512,8456,5056,Consumer,UPI
+ORD-1863,2026-06-13,Pen Set,Stationery,Mumbai,8,198,1584,544,1040,Consumer,Credit Card
+ORD-1864,2025-11-29,USB Drive,Electronics,Pune,7,616,4312,2107,2205,Consumer,UPI
+ORD-1865,2025-02-09,Headphones,Electronics,Chennai,5,1791,8955,5440,3515,Consumer,UPI
+ORD-1866,2025-03-19,Bluetooth Speaker,Electronics,Chennai,2,2461,4922,3148,1774,Corporate,Credit Card
+ORD-1867,2025-08-08,Bluetooth Speaker,Electronics,Delhi,4,2336,9344,6356,2988,Consumer,UPI
+ORD-1868,2025-01-20,Keyboard,Electronics,Indore,8,1093,8744,5312,3432,Small Business,Credit Card
+ORD-1869,2025-02-18,Sneakers,Clothing,Indore,3,2196,6588,4599,1989,Consumer,Debit Card
+ORD-1870,2025-03-19,Bluetooth Speaker,Electronics,Mumbai,1,2583,2583,1498,1085,Consumer,Debit Card
+ORD-1871,2025-05-06,Wireless Mouse,Electronics,Kolkata,1,673,673,397,276,Consumer,UPI
+ORD-1872,2026-06-17,Water Bottle,Home & Kitchen,Indore,6,419,2514,1392,1122,Small Business,Cash
+ORD-1873,2025-01-31,Electric Kettle,Home & Kitchen,Pune,8,1673,13384,6776,6608,Corporate,UPI
+ORD-1874,2025-02-22,Cookware Set,Home & Kitchen,Jaipur,3,2885,8655,5028,3627,Consumer,UPI
+ORD-1875,2025-04-05,Desk Organizer,Stationery,Hyderabad,1,456,456,254,202,Consumer,UPI
+ORD-1876,2025-01-28,Cookware Set,Home & Kitchen,Indore,2,2343,4686,3418,1268,Consumer,Debit Card
+ORD-1877,2025-07-15,Jeans,Clothing,Kolkata,3,1556,4668,2448,2220,Consumer,UPI
+ORD-1878,2025-11-28,Storage Box,Home & Kitchen,Hyderabad,2,654,1308,710,598,Corporate,Debit Card
+ORD-1879,2026-07-02,Sneakers,Clothing,Chennai,3,2645,7935,4512,3423,Corporate,Credit Card
+ORD-1880,2026-01-01,Bluetooth Speaker,Electronics,Bhopal,4,2211,8844,5952,2892,Consumer,Net Banking
+ORD-1881,2025-07-19,T-Shirt,Clothing,Chennai,5,585,2925,1515,1410,Corporate,Debit Card
+ORD-1882,2025-10-10,Electric Kettle,Home & Kitchen,Delhi,3,1581,4743,2907,1836,Consumer,Credit Card
+ORD-1883,2026-11-26,Mixer Grinder,Home & Kitchen,Pune,8,3378,27024,17592,9432,Consumer,UPI
+ORD-1884,2025-03-05,Mixer Grinder,Home & Kitchen,Jaipur,7,3345,23415,14987,8428,Corporate,UPI
+ORD-1885,2026-09-20,Sneakers,Clothing,Indore,5,2603,13015,6830,6185,Consumer,UPI
+ORD-1886,2026-11-20,Cookware Set,Home & Kitchen,Kolkata,7,2425,16975,11823,5152,Consumer,Credit Card
+ORD-1887,2025-10-04,Jacket,Clothing,Pune,2,2611,5222,3394,1828,Consumer,UPI
+ORD-1888,2026-03-27,Desk Organizer,Stationery,Bengaluru,1,532,532,255,277,Consumer,UPI
+ORD-1889,2025-10-17,Mixer Grinder,Home & Kitchen,Delhi,6,3018,18108,13362,4746,Consumer,Debit Card
+ORD-1890,2025-04-21,Headphones,Electronics,Pune,5,1665,8325,5390,2935,Consumer,Credit Card
+ORD-1891,2025-11-10,Desk Lamp,Stationery,Pune,4,1188,4752,2484,2268,Consumer,Credit Card
+ORD-1892,2025-01-16,T-Shirt,Clothing,Indore,7,615,4305,2149,2156,Consumer,Cash
+ORD-1893,2025-09-10,Headphones,Electronics,Hyderabad,1,1991,1991,1160,831,Consumer,Cash
+ORD-1894,2026-02-19,Headphones,Electronics,Kolkata,4,1761,7044,4604,2440,Corporate,UPI
+ORD-1895,2026-04-16,Storage Box,Home & Kitchen,Bhopal,2,766,1532,716,816,Corporate,Credit Card
+ORD-1896,2025-05-01,Notebook Pack,Stationery,Bhopal,1,269,269,102,167,Consumer,UPI
+ORD-1897,2026-04-19,Backpack,Clothing,Mumbai,1,1180,1180,746,434,Corporate,Debit Card
+ORD-1898,2025-11-25,Keyboard,Electronics,Bhopal,7,1151,8057,4949,3108,Small Business,Debit Card
+ORD-1899,2025-12-24,Mixer Grinder,Home & Kitchen,Jaipur,8,3115,24920,19128,5792,Small Business,Net Banking
+ORD-1900,2026-10-30,Office Chair,Stationery,Hyderabad,2,5591,11182,7760,3422,Consumer,Net Banking
+ORD-1901,2025-08-30,Bluetooth Speaker,Electronics,Jaipur,4,2435,9740,5676,4064,Consumer,Debit Card
+ORD-1902,2025-08-20,Notebook Pack,Stationery,Chennai,3,264,792,312,480,Small Business,UPI
+ORD-1903,2026-09-21,T-Shirt,Clothing,Delhi,5,610,3050,1550,1500,Corporate,UPI
+ORD-1904,2025-09-25,Storage Box,Home & Kitchen,Indore,7,647,4529,2702,1827,Small Business,Debit Card
+ORD-1905,2025-07-11,Water Bottle,Home & Kitchen,Bengaluru,2,448,896,494,402,Consumer,Debit Card
+ORD-1906,2026-02-21,Mixer Grinder,Home & Kitchen,Jaipur,4,3117,12468,8496,3972,Small Business,Net Banking
+ORD-1907,2026-11-22,Pen Set,Stationery,Kolkata,4,173,692,288,404,Corporate,Credit Card
+ORD-1908,2025-10-08,Backpack,Clothing,Delhi,7,1433,10031,5250,4781,Consumer,Credit Card
+ORD-1909,2026-02-09,Cookware Set,Home & Kitchen,Pune,8,2631,21048,13536,7512,Corporate,Credit Card
+ORD-1910,2025-06-17,Bluetooth Speaker,Electronics,Mumbai,7,2350,16450,10388,6062,Corporate,Debit Card
+ORD-1911,2026-08-26,Pen Set,Stationery,Mumbai,1,201,201,72,129,Consumer,UPI
+ORD-1912,2025-04-09,Pen Set,Stationery,Chennai,3,180,540,216,324,Corporate,Cash
+ORD-1913,2026-10-19,Wireless Mouse,Electronics,Kolkata,8,624,4992,2936,2056,Consumer,UPI
+ORD-1914,2025-02-17,Backpack,Clothing,Jaipur,3,1208,3624,2196,1428,Corporate,UPI
+ORD-1915,2025-03-18,Jacket,Clothing,Bhopal,7,2619,18333,11011,7322,Consumer,UPI
+ORD-1916,2025-04-03,Sneakers,Clothing,Mumbai,8,2270,18160,11880,6280,Consumer,Cash
+ORD-1917,2025-03-10,Cookware Set,Home & Kitchen,Delhi,8,2646,21168,12856,8312,Consumer,Cash
+ORD-1918,2025-10-23,T-Shirt,Clothing,Jaipur,3,610,1830,924,906,Consumer,UPI
+ORD-1919,2026-10-24,Keyboard,Electronics,Delhi,4,1203,4812,2712,2100,Consumer,UPI
+ORD-1920,2026-09-13,Desk Organizer,Stationery,Pune,5,493,2465,1300,1165,Small Business,Debit Card
+ORD-1921,2026-09-01,Storage Box,Home & Kitchen,Mumbai,8,759,6072,3192,2880,Consumer,Debit Card
+ORD-1922,2025-02-09,Water Bottle,Home & Kitchen,Mumbai,6,480,2880,1332,1548,Consumer,UPI
+ORD-1923,2026-08-01,Backpack,Clothing,Bengaluru,6,1305,7830,4476,3354,Corporate,UPI
+ORD-1924,2025-10-19,Jeans,Clothing,Chennai,6,1534,9204,5148,4056,Consumer,Debit Card
+ORD-1925,2026-07-01,Office Chair,Stationery,Kolkata,7,5139,35973,26341,9632,Corporate,UPI
+ORD-1926,2025-10-29,Bluetooth Speaker,Electronics,Pune,7,2384,16688,10073,6615,Corporate,Credit Card
+ORD-1927,2026-10-11,Office Chair,Stationery,Mumbai,6,5794,34764,23580,11184,Corporate,UPI
+ORD-1928,2026-02-19,Pen Set,Stationery,Indore,3,188,564,222,342,Small Business,UPI
+ORD-1929,2026-04-26,Mixer Grinder,Home & Kitchen,Kolkata,4,3143,12572,9124,3448,Consumer,Debit Card
+ORD-1930,2025-06-28,Desk Lamp,Stationery,Bhopal,7,1000,7000,4872,2128,Corporate,Debit Card
+ORD-1931,2025-05-27,T-Shirt,Clothing,Indore,2,564,1128,624,504,Consumer,Debit Card
+ORD-1932,2025-06-22,Sneakers,Clothing,Delhi,2,2320,4640,3118,1522,Consumer,UPI
+ORD-1933,2025-01-10,Water Bottle,Home & Kitchen,Bengaluru,8,435,3480,1704,1776,Consumer,UPI
+ORD-1934,2025-12-29,Pen Set,Stationery,Indore,6,164,984,414,570,Consumer,Debit Card
+ORD-1935,2025-04-21,Electric Kettle,Home & Kitchen,Kolkata,6,1644,9864,5184,4680,Consumer,UPI
+ORD-1936,2026-11-06,Desk Lamp,Stationery,Mumbai,1,1125,1125,673,452,Small Business,UPI
+ORD-1937,2025-11-08,Desk Lamp,Stationery,Chennai,1,1029,1029,638,391,Consumer,Cash
+ORD-1938,2026-01-13,Wireless Mouse,Electronics,Kolkata,4,635,2540,1464,1076,Consumer,Debit Card
+ORD-1939,2025-07-30,Sneakers,Clothing,Hyderabad,5,2486,12430,7710,4720,Consumer,Debit Card
+ORD-1940,2026-11-02,Jeans,Clothing,Jaipur,4,1660,6640,3368,3272,Small Business,Net Banking
+ORD-1941,2025-09-03,Desk Lamp,Stationery,Delhi,5,1171,5855,3085,2770,Consumer,UPI
+ORD-1942,2026-06-16,Desk Lamp,Stationery,Hyderabad,7,1114,7798,4368,3430,Consumer,Cash
+ORD-1943,2025-10-15,Office Chair,Stationery,Bhopal,3,4960,14880,10686,4194,Consumer,UPI
+ORD-1944,2025-02-26,Bluetooth Speaker,Electronics,Indore,3,2244,6732,4668,2064,Small Business,UPI
+ORD-1945,2025-10-30,Keyboard,Electronics,Bengaluru,1,1269,1269,692,577,Consumer,Net Banking
+ORD-1946,2025-01-12,Keyboard,Electronics,Mumbai,4,1305,5220,2764,2456,Small Business,UPI
+ORD-1947,2026-12-08,Wireless Mouse,Electronics,Hyderabad,4,587,2348,1664,684,Corporate,UPI
+ORD-1948,2026-04-09,Sneakers,Clothing,Bengaluru,6,2192,13152,9228,3924,Corporate,UPI
+ORD-1949,2026-04-11,Bluetooth Speaker,Electronics,Bhopal,6,2579,15474,8838,6636,Small Business,UPI
+ORD-1950,2025-08-02,Storage Box,Home & Kitchen,Bhopal,6,645,3870,2124,1746,Small Business,UPI
+ORD-1951,2025-07-27,Jacket,Clothing,Bengaluru,8,2932,23456,13256,10200,Consumer,Debit Card
+ORD-1952,2026-05-27,Desk Organizer,Stationery,Chennai,7,497,3479,1771,1708,Consumer,Cash
+ORD-1953,2025-02-24,USB Drive,Electronics,Indore,6,593,3558,1794,1764,Small Business,Credit Card
+ORD-1954,2025-02-01,Storage Box,Home & Kitchen,Indore,5,697,3485,1955,1530,Consumer,Cash
+ORD-1955,2025-12-19,Wireless Mouse,Electronics,Bengaluru,4,679,2716,1656,1060,Small Business,UPI
+ORD-1956,2025-11-24,Water Bottle,Home & Kitchen,Delhi,8,493,3944,1856,2088,Consumer,UPI
+ORD-1957,2026-06-03,Desk Lamp,Stationery,Pune,7,1100,7700,4389,3311,Consumer,Debit Card
+ORD-1958,2025-02-12,Backpack,Clothing,Indore,2,1348,2696,1550,1146,Consumer,Credit Card
+ORD-1959,2025-04-20,Headphones,Electronics,Indore,5,1860,9300,5105,4195,Small Business,UPI
+ORD-1960,2025-10-17,T-Shirt,Clothing,Chennai,6,651,3906,1872,2034,Corporate,Credit Card
+ORD-1961,2025-08-20,Water Bottle,Home & Kitchen,Delhi,4,446,1784,864,920,Consumer,UPI
+ORD-1962,2026-01-25,Wireless Mouse,Electronics,Bengaluru,7,668,4676,2863,1813,Small Business,Cash
+ORD-1963,2025-06-06,USB Drive,Electronics,Jaipur,8,497,3976,2440,1536,Consumer,Debit Card
+ORD-1964,2025-09-13,Mixer Grinder,Home & Kitchen,Bhopal,1,2886,2886,2104,782,Corporate,Credit Card
+ORD-1965,2025-01-21,Water Bottle,Home & Kitchen,Jaipur,6,407,2442,1332,1110,Small Business,Credit Card
+ORD-1966,2026-10-03,Keyboard,Electronics,Mumbai,7,1314,9198,4970,4228,Consumer,Debit Card
+ORD-1967,2025-01-18,Desk Lamp,Stationery,Chennai,6,1067,6402,3990,2412,Consumer,Cash
+ORD-1968,2026-10-14,Water Bottle,Home & Kitchen,Kolkata,3,463,1389,687,702,Consumer,Credit Card
+ORD-1969,2025-07-18,Water Bottle,Home & Kitchen,Pune,5,440,2200,1190,1010,Consumer,Debit Card
+ORD-1970,2026-04-03,Headphones,Electronics,Jaipur,6,1820,10920,6432,4488,Corporate,Cash
+ORD-1971,2025-04-13,Storage Box,Home & Kitchen,Hyderabad,3,740,2220,1155,1065,Corporate,Cash
+ORD-1972,2025-08-16,Wireless Mouse,Electronics,Hyderabad,5,608,3040,1920,1120,Consumer,Credit Card
+ORD-1973,2026-05-02,Pen Set,Stationery,Delhi,7,183,1281,525,756,Corporate,UPI
+ORD-1974,2025-10-12,Wireless Mouse,Electronics,Indore,3,600,1800,1170,630,Corporate,UPI
+ORD-1975,2025-08-17,Wireless Mouse,Electronics,Delhi,8,679,5432,3336,2096,Consumer,Debit Card
+ORD-1976,2025-03-06,Sneakers,Clothing,Jaipur,1,2615,2615,1478,1137,Consumer,Debit Card
+ORD-1977,2025-07-06,USB Drive,Electronics,Bhopal,8,543,4344,2272,2072,Corporate,Net Banking
+ORD-1978,2025-04-11,Office Chair,Stationery,Pune,6,5813,34878,22992,11886,Corporate,UPI
+ORD-1979,2025-09-05,Wireless Mouse,Electronics,Kolkata,4,614,2456,1672,784,Consumer,Debit Card
+ORD-1980,2025-05-09,Mixer Grinder,Home & Kitchen,Pune,2,3117,6234,4308,1926,Consumer,UPI
+ORD-1981,2025-11-27,Bluetooth Speaker,Electronics,Bengaluru,8,2205,17640,11664,5976,Consumer,Credit Card
+ORD-1982,2025-09-28,Headphones,Electronics,Bengaluru,6,1843,11058,6666,4392,Consumer,Credit Card
+ORD-1983,2026-06-02,Headphones,Electronics,Hyderabad,5,1630,8150,5250,2900,Consumer,UPI
+ORD-1984,2026-06-06,Jacket,Clothing,Kolkata,4,3014,12056,7060,4996,Consumer,UPI
+ORD-1985,2026-11-28,Jacket,Clothing,Bhopal,6,2903,17418,9618,7800,Consumer,UPI
+ORD-1986,2026-01-07,Bluetooth Speaker,Electronics,Kolkata,8,2167,17336,12192,5144,Consumer,Credit Card
+ORD-1987,2025-07-10,Backpack,Clothing,Jaipur,3,1307,3921,2271,1650,Small Business,Net Banking
+ORD-1988,2025-10-28,Cookware Set,Home & Kitchen,Jaipur,6,2685,16110,10470,5640,Corporate,Cash
+ORD-1989,2026-03-10,Water Bottle,Home & Kitchen,Jaipur,6,433,2598,1398,1200,Corporate,Credit Card
+ORD-1990,2026-01-04,Cookware Set,Home & Kitchen,Kolkata,3,2437,7311,4905,2406,Consumer,Net Banking
+ORD-1991,2026-05-05,Headphones,Electronics,Hyderabad,6,1847,11082,6684,4398,Corporate,Net Banking
+ORD-1992,2026-11-02,Sneakers,Clothing,Delhi,1,2303,2303,1498,805,Consumer,Debit Card
+ORD-1993,2026-11-28,Storage Box,Home & Kitchen,Jaipur,7,741,5187,2751,2436,Small Business,Debit Card
+ORD-1994,2025-01-24,Pen Set,Stationery,Delhi,1,187,187,72,115,Consumer,Debit Card
+ORD-1995,2026-07-12,Mixer Grinder,Home & Kitchen,Bengaluru,8,3131,25048,17064,7984,Consumer,UPI
+ORD-1996,2026-08-02,Jeans,Clothing,Bengaluru,5,1501,7505,4315,3190,Corporate,Credit Card
+ORD-1997,2026-05-19,Bluetooth Speaker,Electronics,Chennai,8,2456,19648,11096,8552,Consumer,Cash
+ORD-1998,2025-10-04,Sneakers,Clothing,Jaipur,8,2670,21360,11184,10176,Consumer,Debit Card
+ORD-1999,2026-10-28,Backpack,Clothing,Indore,1,1171,1171,669,502,Consumer,Net Banking
+ORD-2000,2026-01-12,Storage Box,Home & Kitchen,Pune,7,759,5313,2758,2555,Small Business,Debit Card
